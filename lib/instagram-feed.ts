@@ -23,16 +23,16 @@ type GraphMedia = {
 
 /** Açıklamadaki anahtar kelimelere göre yeni reel'i ilgili sayfalara bağlar. */
 const KEYWORD_RULES: { re: RegExp; blogSlugs?: string[]; serviceSlugs?: string[] }[] = [
-  { re: /all[\s-]?on[\s-]?4/i, blogSlugs: ["all-on-4-mu-all-on-6-mi"], serviceSlugs: ["all-on-4-implant"] },
+  { re: /all[\s-]?on[\s-]?4/i, blogSlugs: ["all-on-4-mu-all-on-6-mi", "takma-disten-sabit-dise-gecis"], serviceSlugs: ["all-on-4-implant"] },
   { re: /all[\s-]?on[\s-]?6/i, blogSlugs: ["all-on-4-mu-all-on-6-mi"], serviceSlugs: ["all-on-6-implant"] },
   { re: /hibrit/i, serviceSlugs: ["hibrit-protez"] },
-  { re: /implant/i, blogSlugs: ["implant-ne-kadar-surer", "implant-mi-kopru-mu"], serviceSlugs: ["implant-tedavisi"] },
+  { re: /implant/i, blogSlugs: ["implant-ne-kadar-surer", "implant-mi-kopru-mu", "implant-agrili-mi"], serviceSlugs: ["implant-tedavisi"] },
   { re: /sin[üu]s|greft/i, blogSlugs: ["sinus-lifting-nedir"], serviceSlugs: ["kemik-grefti-sinus-lifting"] },
-  { re: /hollywood|g[üu]l[üu][şs] tasar/i, blogSlugs: ["hollywood-smile-nedir", "gulus-tasarimi-nasil-yapilir"], serviceSlugs: ["gulus-tasarimi"] },
-  { re: /lamina|veneer/i, blogSlugs: ["lamina-mi-zirkonyum-mu"], serviceSlugs: ["lamina-veneer"] },
-  { re: /zirkonyum/i, blogSlugs: ["zirkonyum-kaplama-kac-gun-surer", "zirkonyum-mu-porselen-mi"], serviceSlugs: ["protez-zirkonyum"] },
+  { re: /hollywood|g[üu]l[üu][şs] tasar/i, blogSlugs: ["hollywood-smile-nedir", "gulus-tasarimi-nasil-yapilir", "gulus-tasarimi-fiyati-neye-gore-degisir"], serviceSlugs: ["gulus-tasarimi"] },
+  { re: /lamina|veneer/i, blogSlugs: ["lamina-mi-zirkonyum-mu", "lamina-dislere-zarar-verir-mi"], serviceSlugs: ["lamina-veneer"] },
+  { re: /zirkonyum/i, blogSlugs: ["zirkonyum-kaplama-kac-gun-surer", "zirkonyum-mu-porselen-mi", "zirkonyum-kaplama-kac-yil-dayanir"], serviceSlugs: ["protez-zirkonyum"] },
   { re: /beyazlat/i, blogSlugs: ["dis-beyazlatma-nasil-yapilir"], serviceSlugs: ["dis-beyazlatma"] },
-  { re: /[şs]effaf plak|aligner|invisalign/i, blogSlugs: ["invisalign-nedir-seffaf-plak-markalari", "seffaf-plak-mi-tel-mi"], serviceSlugs: ["seffaf-plak-tedavisi"] },
+  { re: /[şs]effaf plak|aligner|invisalign/i, blogSlugs: ["invisalign-nedir-seffaf-plak-markalari", "seffaf-plak-mi-tel-mi", "seffaf-plak-tedavisi-kac-ay-surer"], serviceSlugs: ["seffaf-plak-tedavisi"] },
   { re: /ortodonti|di[şs] teli|braket/i, blogSlugs: ["seffaf-plak-mi-tel-mi"], serviceSlugs: ["ortodonti"] },
   { re: /kanal/i, blogSlugs: ["kanal-tedavisi-nedir"], serviceSlugs: ["kanal-tedavisi"] },
   { re: /dolgu/i, serviceSlugs: ["dis-dolgusu"] },

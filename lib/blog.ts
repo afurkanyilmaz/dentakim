@@ -1765,4 +1765,775 @@ Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) ve [
       },
     ],
   },
+  {
+    slug: "implant-fiyatlari-neye-gore-degisir",
+    title: "İmplant Fiyatları Neye Göre Değişir? Maliyeti Belirleyen 8 Etken",
+    excerpt:
+      "İmplant fiyatını belirleyen etkenler: implant sayısı, marka, kemik grefti, üst yapı malzemesi ve geçici diş. Teklifleri doğru karşılaştırmak için kontrol listesi.",
+    date: "2026-12-09",
+    readTime: "8 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, implant tedavisi için ön muayene ve tedavi planı almak istiyorum.",
+    content: `
+Kısa cevap: İmplant fiyatı tek bir rakam değildir. Toplam maliyeti; kaç implant gerektiği, kullanılan implant sistemi, kemik grefti veya sinüs lifting ihtiyacı, üzerine yapılacak dişin malzemesi ve tedavi süresince geçici diş kullanılıp kullanılmayacağı belirler. Bu yüzden doğru fiyat ancak muayene ve görüntüleme sonrası hazırlanan yazılı planla netleşir.
+
+İnternette gördüğünüz “implant fiyatı” rakamları çoğu zaman yalnızca vidanın kendisini kapsar. Oysa hastanın ödediği toplam tutar; cerrahi işlem, ara parça (abutment), üst yapı (kron) ve gerekiyorsa ek işlemlerden oluşur. Aşağıda maliyeti etkileyen başlıca etkenleri ve teklifleri karşılaştırırken sormanız gereken soruları bulabilirsiniz.
+
+## İmplant fiyatını hangi etkenler belirler?
+
+1. **İmplant sayısı:** Tek eksik diş ile tüm çenenin yenilenmesi aynı planla yapılmaz. Dişsiz çenede çoğu zaman her eksik diş için ayrı implant gerekmez; [All-on-4](/hizmetler/all-on-4-implant) veya [All-on-6](/hizmetler/all-on-6-implant) gibi planlarla daha az implant üzerine sabit diş yapılabilir.
+2. **İmplant sistemi (marka):** Sistemler yüzey teknolojisi, parça çeşitliliği, klinik çalışma geçmişi ve yedek parça erişimi açısından farklılık gösterir. Kliniğimizde kullandığımız sistemleri [İmplant Markaları](/blog/implant-markalari-arasindaki-fark) yazımızda anlattık.
+3. **Kemik durumu:** Kemik hacmi yetersizse [kemik grefti veya sinüs lifting](/hizmetler/kemik-grefti-sinus-lifting) gerekebilir. Bu, hem süreyi hem maliyeti etkiler.
+4. **Diş çekimi:** İmplant yapılacak bölgede çekilmesi gereken diş varsa bu işlem plana eklenir.
+5. **Üst yapı malzemesi:** İmplantın üzerine yapılan diş zirkonyum veya metal destekli porselen olabilir. Ön bölgede estetik beklenti daha yüksek olduğu için genellikle [zirkonyum](/hizmetler/protez-zirkonyum) tercih edilir.
+6. **Ara parça (abutment) tipi:** Hazır veya kişiye özel üretilen ara parçalar arasında fark vardır.
+7. **Geçici diş:** İyileşme döneminde ön bölgede estetik geçici diş isteniyorsa bu da plana dahil edilir.
+8. **Görüntüleme:** Planlama için panoramik röntgen yeterli olmayabilir. Gerektiğinde görüntüleme merkezinde tomografi çekilir; bu ücret ayrıca değerlendirilir.
+
+## Ucuz implant teklifinde neye dikkat etmeli?
+
+Düşük bir rakam ilk bakışta cazip görünebilir; ancak teklifin neyi kapsadığını öğrenmeden karşılaştırma yapmak yanıltıcı olur. Teklif alırken şu soruları sorun:
+
+- Fiyata yalnızca implant mı, yoksa ara parça ve üst diş de dahil mi?
+- Hangi implant sistemi kullanılacak, yedek parça ileride bulunabilir mi?
+- Kemik grefti veya sinüs lifting gerekirse plan nasıl değişir?
+- İyileşme döneminde geçici diş verilecek mi?
+- Kontrol randevuları ve olası düzeltmeler planın içinde mi?
+
+> Bu yazı genel bilgilendirme amaçlıdır. Size uygun tedavi ve maliyet, ancak hekim muayenesi ve görüntüleme sonrası belirlenebilir.
+
+## İmplant mı köprü mü daha ekonomik?
+
+Köprünün başlangıç maliyeti çoğu zaman daha düşük görünür; ancak köprü için sağlam komşu dişlerin küçültülmesi gerekir. Komşu dişler sağlamsa implant bu dişleri korur. İki seçeneği ayrıntılı olarak [İmplant mı Köprü mü?](/blog/implant-mi-kopru-mu) yazımızda karşılaştırdık.
+
+## Taksit ve ödeme planı mümkün mü?
+
+İmplant tedavisi aşamalı ilerlediği için ödemeler de çoğu zaman aşamalara bölünebilir. Güncel ödeme seçenekleri için [Fiyatlar](/fiyatlar) sayfamıza bakabilir veya bizi arayabilirsiniz.
+
+## Dentakim'de fiyat nasıl belirlenir?
+
+1. Muayenede ağız içi incelenir, röntgen çekilir ve beklentileriniz dinlenir.
+2. Gerekirse görüntüleme merkezinde tomografi istenir.
+3. Kaç implant gerektiği, kullanılacak sistem, ek işlemler ve üst yapı malzemesi yazılı plana dökülür.
+4. Plan; seans sayısı, bekleme süreleri ve toplam maliyetle birlikte size verilir. Karar vermeden önce soru sormanız için zaman tanınır.
+
+Ön muayene randevusu için telefonla arayabilir ya da WhatsApp'tan yazabilirsiniz. Süreci [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamızda adım adım anlattık.
+    `.trim(),
+    faqs: [
+      {
+        question: "İmplant fiyatına üstteki diş dahil mi?",
+        answer:
+          "Kliniğe göre değişir. Bazı teklifler yalnızca implant vidasını kapsar. Teklif alırken ara parça (abutment) ve üst diş (kron) dahil olup olmadığını mutlaka sorun.",
+      },
+      {
+        question: "İmplant markası fiyatı neden etkiler?",
+        answer:
+          "Sistemler yüzey teknolojisi, parça çeşitliliği, klinik çalışma geçmişi ve yedek parça erişimi bakımından farklıdır. Uygun sistem; kemik durumu ve tedavi planına göre hekim tarafından önerilir.",
+      },
+      {
+        question: "İnternetten implant fiyatı öğrenebilir miyim?",
+        answer:
+          "Genel bilgi alabilirsiniz; ancak kesin maliyet için muayene ve görüntüleme gerekir. Kemik durumu, implant sayısı ve ek işlemler kişiden kişiye değişir.",
+      },
+    ],
+  },
+  {
+    slug: "zirkonyum-kaplama-fiyati-neye-gore-degisir",
+    title: "Zirkonyum Kaplama Fiyatı Neye Göre Değişir? Diş Sayısı ve Malzeme",
+    excerpt:
+      "Zirkonyum kaplama maliyetini etkileyen etkenler: kaç diş kaplanacağı, zirkonyum türü, kanal veya dolgu ihtiyacı ve laboratuvar işçiliği.",
+    date: "2026-12-09",
+    readTime: "7 dk",
+    category: "Protez",
+    serviceSlug: "protez-zirkonyum",
+    whatsappMessage: "Merhaba, zirkonyum kaplama için muayene ve tedavi planı almak istiyorum.",
+    content: `
+Kısa cevap: Zirkonyum kaplama fiyatı; kaplanacak diş sayısına, zirkonyumun türüne (tek katman veya porselen kaplı), dişlerin kaplamadan önce kanal veya dolgu ihtiyacına, diş eti düzenlemesi gerekip gerekmediğine ve laboratuvar işçiliğine göre değişir. Diş başına verilen rakam tek başına karar vermek için yeterli değildir; toplam plan önemlidir.
+
+Zirkonyum, metal içermediği için ışığı doğal dişe yakın geçirir ve diş eti kenarında koyu çizgi oluşturmaz. Bu nedenle özellikle ön dişlerde ve [gülüş tasarımı](/hizmetler/gulus-tasarimi) vakalarında sık tercih edilir. Ancak her kaplama planı aynı değildir.
+
+## Zirkonyum kaplama maliyetini neler belirler?
+
+- **Diş sayısı:** Yalnızca bir kırık dişin kaplanması ile tüm gülüş hattının yenilenmesi farklı planlardır. Gülüşte görünen diş sayısı kişiden kişiye değişir; genellikle 6 ile 10 diş arasında planlanır.
+- **Zirkonyum türü:** Tek parça (monolitik) zirkonyum daha dayanıklıdır; üzerine porselen katmanlanan zirkonyum ön dişlerde daha canlı bir görünüm sağlayabilir.
+- **Ön hazırlık:** Kaplanacak dişte çürük, eski dolgu veya kanal tedavisi ihtiyacı varsa önce bunlar tamamlanır.
+- **Diş eti düzenlemesi:** Gülüşte diş eti seviyeleri dengesizse kaplamadan önce küçük bir düzenleme gerekebilir.
+- **Dijital tasarım ve prova:** Gülüş tasarımında kalıcı kaplamadan önce yapılan prova, sonucu önceden görmenizi sağlar.
+- **Laboratuvar işçiliği:** Renk geçişleri ve yüzey dokusu, dişin doğal görünmesinde belirleyicidir.
+
+## Zirkonyum mu, lamina mı, porselen mi?
+
+Dişleriniz sağlam ve yalnızca renk ya da form değişikliği istiyorsanız [lamina](/hizmetler/lamina-veneer) daha az aşındırma ile uygulanabilir. Dişlerde büyük dolgular, kırıklar veya kanal tedavisi varsa zirkonyum daha uygun olabilir. Ayrıntılı karşılaştırma için [Lamina mı Zirkonyum mu?](/blog/lamina-mi-zirkonyum-mu) ve [Zirkonyum mu Porselen mi?](/blog/zirkonyum-mu-porselen-mi) yazılarımıza bakabilirsiniz.
+
+## Zirkonyum kaplama kaç seansta biter?
+
+Çoğu vakada süreç 1–2 hafta içinde tamamlanır: muayene ve planlama, dişlerin hazırlanması ve ölçü, prova ve yapıştırma. Ayrıntılı takvim için [Zirkonyum Kaplama Kaç Gün Sürer?](/blog/zirkonyum-kaplama-kac-gun-surer) yazımızı okuyabilirsiniz.
+
+> Bu yazı genel bilgilendirme amaçlıdır. Size uygun malzeme ve maliyet muayene sonrası belirlenir.
+
+## Teklif alırken nelere dikkat etmeli?
+
+- Kaç diş kaplanacak ve neden?
+- Kaplama öncesi dolgu, kanal veya diş eti işlemi gerekiyor mu?
+- Kalıcı kaplamadan önce prova yapılacak mı?
+- Hangi zirkonyum türü kullanılacak?
+- Yapıştırma sonrası kontrol randevuları plana dahil mi?
+
+## Dentakim'de süreç nasıl işler?
+
+Muayenede dişleriniz, diş etiniz ve kapanışınız değerlendirilir; beklentilerinizi fotoğraflar üzerinden konuşuruz. Ardından kaç diş kaplanacağı, malzeme seçimi ve toplam maliyet yazılı olarak paylaşılır. Rengi ve formu kalıcı işleme geçmeden önce birlikte karar veririz. Detaylar için [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfamıza göz atabilir, [Fiyatlar](/fiyatlar) sayfamızdan fiyatı etkileyen etkenleri inceleyebilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Zirkonyum kaplama için dişler çok kesilir mi?",
+        answer:
+          "Kaplama için dişin yüzeyinden belirli bir miktar aşındırma gerekir. Miktar; dişin durumu, renk değişikliği ihtiyacı ve seçilen malzemeye göre değişir. Sağlam dişlerde daha az aşındırma gerektiren lamina bir seçenek olabilir.",
+      },
+      {
+        question: "Zirkonyum kaplamanın rengi sonradan değişir mi?",
+        answer:
+          "Zirkonyum ve porselen yüzeyler çay, kahve gibi içeceklerden doğal dişe göre çok daha az etkilenir. Ancak kaplamanın çevresindeki doğal dişler ve diş eti zamanla değişebilir.",
+      },
+    ],
+  },
+  {
+    slug: "gulus-tasarimi-fiyati-neye-gore-degisir",
+    title: "Gülüş Tasarımı ve Hollywood Smile Fiyatı Neye Göre Değişir?",
+    excerpt:
+      "Gülüş tasarımı maliyetini belirleyen etkenler: diş sayısı, lamina veya zirkonyum seçimi, beyazlatma, diş eti düzenlemesi ve dijital prova.",
+    date: "2026-12-09",
+    readTime: "7 dk",
+    category: "Gülüş Tasarımı",
+    serviceSlug: "gulus-tasarimi",
+    whatsappMessage: "Merhaba, gülüş tasarımı için ön görüşme ve dijital planlama hakkında bilgi almak istiyorum.",
+    content: `
+Kısa cevap: Gülüş tasarımı tek bir işlem değil, kişiye özel bir plandır. Fiyatı; kaç dişe işlem yapılacağı, lamina mı zirkonyum mu kullanılacağı, beyazlatma veya diş eti düzenlemesi gerekip gerekmediği ve dijital tasarım ile prova aşamalarına göre değişir. Bazı hastalarda yalnızca beyazlatma ve küçük bonding düzeltmeleri yeterli olurken bazılarında tüm gülüş hattı yeniden planlanır.
+
+“Hollywood Smile” ifadesi genellikle gülüşte görünen tüm dişlerin lamina veya zirkonyum ile yenilendiği kapsamlı planlar için kullanılır. Ancak doğal ve yüzle uyumlu bir sonuç için her vaka ayrı değerlendirilir; herkes için aynı beyazlık ve aynı form uygun değildir.
+
+## Gülüş tasarımı fiyatını hangi etkenler belirler?
+
+- **İşlem yapılacak diş sayısı:** Gülüşte görünen dişler kişiden kişiye değişir. Bazı hastalarda 6, bazılarında 10 veya daha fazla diş planlanır.
+- **Malzeme seçimi:** [Lamina](/hizmetler/lamina-veneer) ince porselen yapraklardır ve sağlam dişlerde tercih edilir. Büyük dolgulu veya kırık dişlerde [zirkonyum](/hizmetler/protez-zirkonyum) daha uygun olabilir. Aynı gülüşte iki malzeme birlikte kullanılabilir.
+- **Ön hazırlık:** Çürük, diş eti iltihabı veya eski dolgular varsa önce bunlar tedavi edilir.
+- **Diş eti düzenlemesi:** Gülerken diş etinin fazla görünmesi veya seviyelerin dengesiz olması gülüş tasarımını etkiler.
+- **Beyazlatma:** Kaplama yapılmayacak dişlerin renginin yeni dişlerle uyumlu olması için önce [beyazlatma](/hizmetler/dis-beyazlatma) önerilebilir.
+- **Dijital tasarım ve prova:** Kalıcı işlemden önce yeni gülüşünüzü ağız içinde denemeniz, sonucu birlikte kararlaştırmanızı sağlar.
+- **Ortodontik hazırlık:** Çapraşıklık belirginse önce [şeffaf plak](/hizmetler/seffaf-plak-tedavisi) ile dişleri hizalamak daha az aşındırma ile daha iyi sonuç verebilir.
+
+## Daha az işlemle aynı etki mümkün mü?
+
+Evet, bazı vakalarda. Dişleriniz sağlam ve yalnızca renk sorunu varsa beyazlatma yeterli olabilir. Küçük kırıklar ve aralıklar için [bonding](/blog/bonding-nedir) uygulanabilir. Gülüş tasarımında amaç, mümkün olan en az müdahale ile hedeflenen görünüme ulaşmaktır.
+
+> Bu yazı genel bilgilendirme amaçlıdır. Her gülüş tasarımı planı muayene sonrası kişiye özel hazırlanır.
+
+## Gülüş tasarımı ne kadar sürer?
+
+Hazırlık gerektirmeyen vakalarda süreç genellikle 1–2 hafta içinde tamamlanır. Ortodontik hazırlık, implant veya diş eti tedavisi gerekiyorsa süre uzar. Aşamaları [Gülüş Tasarımı Nasıl Yapılır?](/blog/gulus-tasarimi-nasil-yapilir) yazımızda anlattık.
+
+## Dentakim'de gülüş tasarımı nasıl planlanır?
+
+1. Muayene, röntgen ve yüz-gülüş fotoğrafları alınır.
+2. Beklentileriniz konuşulur; yüz hatlarınız, dudak çizginiz ve ten renginize uygun seçenekler değerlendirilir.
+3. Dijital tasarım hazırlanır ve ağız içinde prova yapılır.
+4. Diş sayısı, malzeme, seans takvimi ve toplam maliyet yazılı plana dökülür.
+5. Renk ve form, kalıcı işleme geçmeden önce birlikte onaylanır.
+
+Ön görüşme için bizi arayabilir veya WhatsApp'tan yazabilirsiniz. Ayrıntılar [Gülüş Tasarımı](/hizmetler/gulus-tasarimi) sayfamızda.
+    `.trim(),
+    faqs: [
+      {
+        question: "Hollywood Smile ile gülüş tasarımı aynı şey mi?",
+        answer:
+          "Gülüş tasarımı genel planlama sürecinin adıdır. Hollywood Smile ise genellikle gülüşte görünen tüm dişlerin lamina veya zirkonyum ile yenilendiği kapsamlı planlar için kullanılan bir ifadedir.",
+      },
+      {
+        question: "Gülüş tasarımı için kaç diş yapılması gerekir?",
+        answer:
+          "Gülüşte görünen diş sayısına ve beklentiye göre değişir. Bazı hastalarda 6 ön diş yeterli olurken, geniş gülen kişilerde 8–10 diş planlanabilir. Karar muayene ve fotoğraf analizinden sonra verilir.",
+      },
+      {
+        question: "Sonucu önceden görebilir miyim?",
+        answer:
+          "Evet. Dijital tasarım ve ağız içi prova ile yeni gülüşünüzü kalıcı işlemden önce deneyebilir, renk ve form üzerinde birlikte karar verebilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "implant-agrili-mi",
+    title: "İmplant Ağrılı mı? İşlem Sırasında ve Sonrasında Neler Hissedilir",
+    excerpt:
+      "İmplant işlemi lokal anestezi altında yapılır. İşlem sırasında ve sonraki günlerde ne hissedilir, şişlik ne kadar sürer, ağrıyı azaltmak için neler yapılır?",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, implant tedavisi hakkında bilgi almak ve muayene randevusu oluşturmak istiyorum.",
+    content: `
+Kısa cevap: İmplant işlemi lokal anestezi altında yapılır; işlem sırasında ağrı hissedilmez, yalnızca baskı ve titreşim hissi olabilir. Anestezi geçtikten sonra ilk 2–3 gün hafif ağrı ve şişlik görülebilir; bu genellikle hekimin önerdiği ağrı kesicilerle kontrol altına alınır ve birkaç gün içinde azalır.
+
+İmplant tedavisini erteleyen hastaların en sık nedeni ağrı korkusudur. Oysa birçok hasta, tek bir implantın yerleştirilmesini diş çekiminden daha rahat geçtiğini ifade eder. Hissedilenler; implant sayısına, kemik grefti yapılıp yapılmadığına ve kişinin ağrı eşiğine göre değişir.
+
+## İşlem sırasında ne hissedilir?
+
+- Lokal anestezi bölgeyi tamamen uyuşturur; kesi ve yerleştirme sırasında ağrı hissedilmez.
+- Kemik hazırlanırken baskı ve titreşim hissi olabilir.
+- Tek implant için işlem süresi genellikle 30–60 dakika arasındadır; birden fazla implant veya ek işlemlerde süre uzar.
+- Kaygısı yüksek hastalarda işlem öncesi bu durum hekimle konuşulmalıdır.
+
+## İşlemden sonra ne beklemeli?
+
+1. **İlk gün:** Anestezi 2–4 saat içinde geçer. Hafif sızlama ve az miktarda kanama normaldir.
+2. **2.–3. gün:** Şişlik genellikle bu günlerde en belirgin halini alır, ardından azalır.
+3. **1 hafta:** Dikişler alınır veya kendiliğinden erir; çoğu hasta normal yaşamına dönmüş olur.
+
+## Ağrıyı ve şişliği azaltmak için ne yapılmalı?
+
+- İlk 24 saat yanağa aralıklı soğuk uygulama yapın.
+- Hekiminizin önerdiği ilaçları düzenli kullanın.
+- İlk gün sıcak, sert ve baharatlı yiyeceklerden kaçının; ılık ve yumuşak gıdalar tercih edin.
+- İşlem bölgesini çiğneme için kullanmayın.
+- Sigara iyileşmeyi yavaşlatır; bu dönemde bırakmanız önerilir.
+
+Ayrıntılı bakım önerileri için [İmplant Sonrası Bakım](/blog/implant-sonrasi-bakim) yazımıza bakabilirsiniz.
+
+> Ağrı birkaç gün içinde azalmak yerine artıyorsa, şişlik 4–5 günden sonra büyüyorsa, ateş veya kötü koku varsa vakit kaybetmeden kliniğinizi arayın.
+
+## Kemik grefti veya sinüs lifting yapılırsa?
+
+Ek cerrahi işlem yapılan vakalarda şişlik ve hassasiyet biraz daha belirgin olabilir. Sinüs lifting sonrası burun sümkürmekten ve ağır egzersizden bir süre kaçınmak gerekir. Bu işlemler hakkında bilgiyi [Sinüs Lifting Nedir?](/blog/sinus-lifting-nedir) yazımızda bulabilirsiniz.
+
+## Dentakim'de implant süreci
+
+Muayenede kemik durumunuz değerlendirilir, gerekirse görüntüleme merkezinde tomografi istenir. İşlem öncesi neler hissedeceğinizi, kaç seans süreceğini ve iyileşme döneminde yapmanız gerekenleri ayrıntılı olarak anlatırız. Tüm aşamalar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilir, sorularınız için bizi arayabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "İmplant mı diş çekimi mi daha ağrılı?",
+        answer:
+          "Kişiden kişiye değişir. Basit bir tek implant işlemi sonrası hissedilen rahatsızlık, birçok hastada zor bir diş çekimine benzer veya daha azdır. Kemik grefti gibi ek işlemler hassasiyeti artırabilir.",
+      },
+      {
+        question: "İmplanttan sonra işe gidebilir miyim?",
+        answer:
+          "Tek veya birkaç implant sonrası çoğu hasta ertesi gün işine dönebilir. Kapsamlı cerrahi işlemlerden sonra 1–2 gün dinlenmek önerilebilir.",
+      },
+      {
+        question: "İmplant sonrası şişlik ne kadar sürer?",
+        answer:
+          "Şişlik genellikle 2.–3. günde en belirgin halini alır ve ardından azalır. Bir hafta içinde büyük ölçüde geçer.",
+      },
+    ],
+  },
+  {
+    slug: "tek-gunde-implant-mumkun-mu",
+    title: "Tek Günde İmplant Mümkün mü? Hemen Yükleme Kimlere Uygun",
+    excerpt:
+      "Aynı gün implant ve geçici diş (hemen yükleme) hangi koşullarda yapılabilir? Avantajları, sınırları ve kalıcı dişin ne zaman takıldığı.",
+    date: "2026-12-09",
+    readTime: "7 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, aynı gün geçici dişli implant için uygun olup olmadığımı öğrenmek istiyorum.",
+    content: `
+Kısa cevap: Uygun vakalarda implant yerleştirildiği gün veya birkaç gün içinde üzerine geçici sabit diş takılabilir. Buna “hemen yükleme” denir. Ancak kalıcı diş, implantın kemikle kaynaşmasından (genellikle birkaç ay) sonra yapılır. Yani “tek günde implant” ifadesi, tedavinin tamamının bir günde bittiği anlamına gelmez; hastanın o gün dişsiz kalmadan klinikten ayrılması anlamına gelir.
+
+## Hemen yükleme nedir?
+
+Klasik implant tedavisinde implant yerleştirildikten sonra kemikle kaynaşması için beklenir; bu sürede bölge dişsiz kalabilir veya hareketli geçici protez kullanılır. Hemen yüklemede ise implant yeterli sağlamlıkta yerleştirilebildiyse aynı gün veya 1–3 gün içinde üzerine geçici sabit diş takılır.
+
+## Kimler için uygun olabilir?
+
+- Kemik hacmi ve yoğunluğu yeterli olan hastalar
+- İmplantın yerleştirme anında yeterli sabitlik (primer stabilite) kazandığı vakalar
+- Diş sıkma alışkanlığı kontrol altında olan hastalar
+- Kontrolsüz diyabet gibi iyileşmeyi etkileyen bir durumu olmayan hastalar
+- Ön bölgede estetik nedenle dişsiz kalmak istemeyen hastalar
+
+Dişsiz çenelerde [All-on-4](/hizmetler/all-on-4-implant) ve [All-on-6](/hizmetler/all-on-6-implant) planları, hemen yüklemenin en sık uygulandığı tedavilerdir.
+
+## Hangi durumlarda beklemek gerekir?
+
+- Kemik grefti veya sinüs lifting yapılması gerekiyorsa
+- İmplant yeterli sabitlikle yerleştirilemediyse
+- Çekim bölgesinde aktif enfeksiyon varsa
+- Yoğun diş sıkma veya gıcırdatma varsa
+
+Bu durumlarda beklemek, implantın başarısı için daha güvenli olabilir. Karar, işlem sırasında elde edilen ölçümlere göre hekim tarafından verilir.
+
+> Hemen yükleme her hastaya uygulanamaz. Uygun olup olmadığınız muayene, görüntüleme ve işlem sırasındaki bulgulara göre belirlenir.
+
+## Geçici dişle neye dikkat edilmeli?
+
+Geçici diş estetik ve konuşma için takılır; implantlar henüz kemikle kaynaşmadığı için bu dönemde sert yiyecekleri ısırmamak gerekir. Hekiminiz genellikle ilk haftalarda yumuşak bir beslenme planı önerir.
+
+## Kalıcı diş ne zaman takılır?
+
+İmplantın kemikle kaynaşması genellikle alt çenede 2–4 ay, üst çenede 3–6 ay sürer. Bu süre sonunda ölçü alınır ve kalıcı diş yapılır. Tüm süreci [İmplant Ne Kadar Sürer?](/blog/implant-ne-kadar-surer) yazımızda anlattık.
+
+## Dentakim'de nasıl planlanır?
+
+Muayenede kemik durumunuz değerlendirilir; gerekirse görüntüleme merkezinde tomografi istenir. Hemen yükleme için uygun görünüyorsanız plan buna göre hazırlanır, ancak son karar işlem sırasında verilir. Detaylar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Tek günde implant ile kalıcı diş takılır mı?",
+        answer:
+          "Hayır. Aynı gün genellikle geçici sabit diş takılır. Kalıcı diş, implant kemikle kaynaştıktan sonra yapılır.",
+      },
+      {
+        question: "Hemen yükleme implantın başarısını azaltır mı?",
+        answer:
+          "Doğru seçilmiş vakalarda hemen yükleme yaygın olarak uygulanan bir yöntemdir. Kemik ve implant sabitliği yeterli değilse beklemek daha güvenli olabilir; bu kararı hekim verir.",
+      },
+    ],
+  },
+  {
+    slug: "implant-yas-siniri",
+    title: "İmplant İçin Yaş Sınırı Var mı? 60, 70 ve 80 Yaşında İmplant",
+    excerpt:
+      "İmplant için üst yaş sınırı yoktur; belirleyici olan genel sağlık ve kemik durumudur. Gençlerde alt yaş sınırı ve ileri yaşta dikkat edilmesi gerekenler.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, ileri yaşta implant yapılıp yapılamayacağını öğrenmek istiyorum.",
+    content: `
+Kısa cevap: İmplant için bir üst yaş sınırı yoktur. Belirleyici olan yaş değil; genel sağlık durumu, kullanılan ilaçlar, kemik hacmi ve ağız hijyenidir. Alt sınırda ise çene gelişiminin tamamlanması beklenir; bu genellikle 18 yaşından sonradır.
+
+## Gençlerde implant ne zaman yapılabilir?
+
+Çene kemiği büyümesini sürdürdüğü dönemde yerleştirilen implant, çevre dişlerle birlikte hareket etmez ve zamanla seviye farkı oluşabilir. Bu yüzden implant için çene gelişiminin tamamlanması beklenir. Bu dönemde eksik diş için geçici çözümler (yapıştırma köprü veya hareketli geçici diş) kullanılabilir.
+
+## İleri yaşta implant yapılabilir mi?
+
+Evet. 60, 70 ve 80 yaşlarında implant tedavisi yapılan çok sayıda hasta vardır. İleri yaşta özellikle şu konular değerlendirilir:
+
+- **Genel sağlık:** Kalp hastalığı, diyabet, tansiyon gibi durumlar kontrol altında olmalıdır.
+- **Kullanılan ilaçlar:** Kan sulandırıcılar ve kemik erimesi (osteoporoz) ilaçları planlamayı etkileyebilir. Kullandığınız tüm ilaçları hekiminize mutlaka bildirin.
+- **Kemik hacmi:** Uzun süre takma diş kullanan hastalarda kemik erimiş olabilir. Bu durumda [kemik grefti](/hizmetler/kemik-grefti-sinus-lifting) veya daha az implant gerektiren planlar düşünülür.
+- **Bakım kolaylığı:** Temizliği kolay bir plan seçmek uzun vadede önemlidir.
+
+## Takma dişi oynayan yaşlı hastalar için seçenekler
+
+Hareketli protezi oynayan, yemek yerken veya konuşurken rahatsız olan hastalar için birkaç seçenek vardır:
+
+- **İmplant destekli hareketli protez:** 2–4 implant üzerine takılıp çıkarılan, oynamayan protez.
+- **Sabit diş:** [All-on-4](/hizmetler/all-on-4-implant), [All-on-6](/hizmetler/all-on-6-implant) veya [hibrit protez](/hizmetler/hibrit-protez) ile dişler sabitlenir.
+
+Bu seçenekleri [Takma Dişten Sabit Dişe Geçiş](/blog/takma-disten-sabit-dise-gecis) yazımızda ayrıntılı anlattık.
+
+> Yaş tek başına engel değildir; ancak her hasta ayrı değerlendirilir. Gerekirse hekiminiz doktorunuzdan görüş isteyebilir.
+
+## Diyabet veya kalp hastalığı varsa?
+
+Kontrol altındaki diyabet çoğu zaman implant için engel değildir. Kalp hastalığı veya kan sulandırıcı kullanımında, işlem planı ilgili hekiminizle birlikte yapılır. Daha fazla bilgi için [Şeker Hastaları İmplant Yaptırabilir mi?](/blog/seker-hastasi-implant-yaptirabilir-mi) yazımıza bakabilirsiniz.
+
+## Dentakim'de değerlendirme
+
+Muayenede genel sağlık geçmişiniz ve ilaçlarınız sorulur, kemik durumunuz incelenir. Size ve yaşam tarzınıza uygun, bakımı kolay bir plan birlikte belirlenir. Ayrıntılar [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamızda.
+    `.trim(),
+    faqs: [
+      {
+        question: "80 yaşında implant yaptırılır mı?",
+        answer:
+          "Genel sağlık durumu ve kemik yapısı uygunsa yaş tek başına engel değildir. Kullanılan ilaçlar ve sistemik hastalıklar muayenede ayrıntılı değerlendirilir.",
+      },
+      {
+        question: "Kaç yaşından itibaren implant yapılabilir?",
+        answer:
+          "Çene gelişiminin tamamlanması beklenir; bu genellikle 18 yaşından sonradır. Kesin karar röntgen ve muayene ile verilir.",
+      },
+      {
+        question: "Osteoporoz ilacı kullanıyorum, implant yaptırabilir miyim?",
+        answer:
+          "Bazı kemik erimesi ilaçları implant planlamasını etkileyebilir. Kullandığınız ilacı, süresini ve uygulama şeklini hekiminize bildirmeniz gerekir; karar buna göre verilir.",
+      },
+    ],
+  },
+  {
+    slug: "seker-hastasi-implant-yaptirabilir-mi",
+    title: "Şeker Hastaları İmplant Yaptırabilir mi? Diyabet ve Sigara",
+    excerpt:
+      "Kontrol altındaki diyabet çoğu zaman implant için engel değildir. Diyabet ve sigaranın implant iyileşmesine etkisi, tedavi öncesi ve sonrası dikkat edilecekler.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, diyabetim var. İmplant için uygun olup olmadığımı öğrenmek istiyorum.",
+    content: `
+Kısa cevap: Kan şekeri kontrol altında olan diyabet hastalarına implant yapılabilir. Kontrolsüz diyabet ve yoğun sigara kullanımı ise iyileşmeyi yavaşlatır ve implantın kemikle kaynaşma riskini artırır. Bu yüzden tedavi öncesi güncel kan değerleriniz ve alışkanlıklarınız değerlendirilir.
+
+## Diyabet implantı nasıl etkiler?
+
+Yüksek kan şekeri; yara iyileşmesini yavaşlatabilir, enfeksiyon riskini artırabilir ve diş eti hastalığına yatkınlığı yükseltir. Diş eti ve implant çevresi dokuların sağlığı, implantın uzun ömürlü olması için çok önemlidir.
+
+## İmplant öncesi neler değerlendirilir?
+
+- **Güncel HbA1c değeri:** Son 2–3 aylık ortalama kan şekerinizi gösterir. Değerin uygun aralıkta olup olmadığı hekiminizle birlikte değerlendirilir.
+- **Kullanılan ilaçlar ve insülin:** İşlem günü öğün ve ilaç saatleri buna göre planlanır.
+- **Diş eti sağlığı:** Aktif diş eti hastalığı varsa önce tedavi edilir.
+- **Diğer hastalıklar:** Kalp, böbrek veya dolaşım sorunları varsa ilgili hekiminizin görüşü istenebilir.
+
+> Kan şekeriniz düzensizse implantı ertelemek ve önce kontrol sağlamak daha güvenli olabilir. Bu karar hekiminizle birlikte verilir.
+
+## Sigara implantı etkiler mi?
+
+Evet. Sigara ağız içi dokulara giden kan akışını azaltır; iyileşmeyi yavaşlatır ve implant çevresinde kemik kaybı riskini artırır. İmplant planlıyorsanız:
+
+- İşlemden önce ve iyileşme döneminde sigarayı mümkün olduğunca bırakın.
+- Bırakamıyorsanız bunu hekiminize açıkça söyleyin; plan ve kontrol sıklığı buna göre ayarlanır.
+- Ağız hijyenine ve düzenli kontrollere ekstra özen gösterin.
+
+## İmplanttan sonra nelere dikkat etmeli?
+
+1. Kan şekerinizi işlem sonrası günlerde daha sık ölçün.
+2. Hekiminizin önerdiği ilaçları eksiksiz kullanın.
+3. Yumuşak ve dengeli beslenin; öğün atlamayın.
+4. İmplant çevresini her gün fırçalayın, ara yüz fırçası kullanın.
+5. 6 ayda bir kontrol ve profesyonel temizliği aksatmayın.
+
+Ayrıntılı bakım önerileri için [İmplant Sonrası Bakım](/blog/implant-sonrasi-bakim) yazımıza bakabilirsiniz.
+
+## Dentakim'de değerlendirme
+
+Muayenede sağlık geçmişiniz, ilaçlarınız ve kan değerleriniz sorulur. İmplant için uygunsanız plan buna göre hazırlanır; gerekiyorsa önce diş eti tedavisi veya kan şekeri kontrolü önerilir. Ayrıntılar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Şeker hastasına implant yapılır mı?",
+        answer:
+          "Kan şekeri kontrol altındaysa çoğu zaman yapılabilir. Güncel kan değerleri, ilaçlar ve diş eti sağlığı muayenede değerlendirilir.",
+      },
+      {
+        question: "Sigara içenlere implant yapılır mı?",
+        answer:
+          "Yapılabilir, ancak sigara iyileşmeyi yavaşlatır ve implant çevresinde sorun riskini artırır. İşlem öncesi ve iyileşme döneminde sigarayı bırakmanız önerilir.",
+      },
+    ],
+  },
+  {
+    slug: "takma-disten-sabit-dise-gecis",
+    title: "Takma Dişten Kurtulmak: Hareketli Protezden Sabit Dişe Geçiş",
+    excerpt:
+      "Oynayan takma dişe alternatifler: implant destekli protez, All-on-4, All-on-6 ve hibrit protez. Hangi seçenek kimlere uygun, süreç nasıl işler?",
+    date: "2026-12-09",
+    readTime: "8 dk",
+    category: "İmplant",
+    serviceSlug: "all-on-4-implant",
+    whatsappMessage: "Merhaba, takma dişim oynuyor. Sabit diş seçenekleri hakkında bilgi almak istiyorum.",
+    content: `
+Kısa cevap: Takma dişi oynayan, yemek yerken veya konuşurken rahatsız olan hastalar için implant destekli çözümler vardır. 2–4 implant üzerine takılan protez oynamayı azaltır; [All-on-4](/hizmetler/all-on-4-implant), [All-on-6](/hizmetler/all-on-6-implant) veya [hibrit protez](/hizmetler/hibrit-protez) ile ise dişler tamamen sabit hale getirilir. Hangisinin uygun olduğu kemik durumuna, beklentinize ve bütçenize göre belirlenir.
+
+## Takma diş neden zamanla oynamaya başlar?
+
+Diş kaybından sonra çene kemiği uyarılmadığı için zamanla erir. Kemik eridikçe protezin oturduğu zemin değişir ve protez oynamaya başlar. Bu yüzden yıllar içinde protezin yeniden yapılması veya astarlanması gerekebilir. Alt çenede dil ve kas hareketleri nedeniyle bu sorun daha belirgindir.
+
+## Seçenekler nelerdir?
+
+- **İmplant destekli hareketli protez:** Alt veya üst çeneye yerleştirilen 2–4 implant üzerine çıtçıtlı sistemle takılan protezdir. Protez yine çıkarılarak temizlenir; ancak oynaması belirgin şekilde azalır.
+- **All-on-4:** Dört implant üzerine sabit bir diş sırası yapılır. Arka bölgedeki implantlar açılı yerleştirilerek kemik yetersizliği olan bölgelerden kaçınılabilir.
+- **All-on-6:** Altı implant ile yükün daha geniş bir alana dağıtıldığı sabit plandır. Kemik hacmi yeterli olan hastalarda tercih edilebilir.
+- **Hibrit protez:** İmplantlara vidalanan, hekim tarafından sökülüp temizlenebilen sabit protezdir.
+
+Farkları [All-on-4 mü All-on-6 mı?](/blog/all-on-4-mu-all-on-6-mi) yazımızda ayrıntılı karşılaştırdık.
+
+## Hangi seçenek kime uygun?
+
+- Bütçe öncelikliyse ve protezi çıkarıp temizlemek sizi rahatsız etmiyorsa implant destekli hareketli protez iyi bir başlangıç olabilir.
+- Dişlerin tamamen sabit olmasını istiyorsanız All-on-4, All-on-6 veya hibrit protez planlanır.
+- Kemik erimesi ileri düzeydeyse açılı implant kullanılan planlar veya [kemik grefti](/hizmetler/kemik-grefti-sinus-lifting) değerlendirilir.
+
+> Uygun plan muayene ve görüntüleme sonrası belirlenir. Gerektiğinde görüntüleme merkezinde tomografi istenir.
+
+## Tedavi süresince dişsiz kalır mıyım?
+
+Çoğu planda hayır. Uygun vakalarda implantlar yerleştirildikten sonra aynı gün veya birkaç gün içinde geçici sabit diş takılabilir. Kalıcı dişler, implantlar kemikle kaynaştıktan sonra yapılır. Ayrıntılar için [Tek Günde İmplant Mümkün mü?](/blog/tek-gunde-implant-mumkun-mu) yazımıza bakabilirsiniz.
+
+## Sabit dişlerin bakımı nasıl yapılır?
+
+Sabit dişler ağızdan çıkarılmaz. Günlük fırçalamaya ek olarak ara yüz fırçası ve ağız duşu kullanılması önerilir. Düzenli kontroller ve profesyonel temizlik, implantların uzun süre sağlıklı kalması için önemlidir.
+
+## Dentakim'de süreç
+
+1. Muayene ve röntgen; gerekirse tomografi.
+2. Mevcut protezinizin ve beklentilerinizin değerlendirilmesi.
+3. Seçeneklerin; implant sayısı, süre ve maliyetle birlikte yazılı olarak sunulması.
+4. Cerrahi aşama ve uygunsa geçici sabit diş.
+5. İyileşme sonrası kalıcı dişlerin yapılması ve düzenli kontroller.
+
+Ön görüşme için bizi arayabilir veya WhatsApp'tan yazabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Takma dişi sabitlemek için kaç implant gerekir?",
+        answer:
+          "Hareketli protezi sabitlemek için genellikle 2–4 implant yeterlidir. Tamamen sabit dişler için çoğu zaman 4 veya 6 implant planlanır.",
+      },
+      {
+        question: "Uzun süre takma diş kullandım, kemiğim yeterli mi?",
+        answer:
+          "Uzun süre protez kullanımında kemik erimesi görülebilir. Kemik durumu röntgen ve gerekirse tomografi ile değerlendirilir; açılı implantlar veya kemik grefti ile çoğu vakada çözüm planlanabilir.",
+      },
+      {
+        question: "Sabit dişler takma diş gibi geceleri çıkarılır mı?",
+        answer:
+          "Hayır. All-on-4, All-on-6 ve hibrit protez sabittir; hasta tarafından çıkarılmaz. Hibrit protez kontrol randevularında hekim tarafından sökülüp temizlenebilir.",
+      },
+    ],
+  },
+  {
+    slug: "lamina-dislere-zarar-verir-mi",
+    title: "Lamina Dişlere Zarar Verir mi? Ne Kadar Aşındırılır",
+    excerpt:
+      "Lamina için dişlerden ne kadar aşındırma yapılır, işlem geri alınabilir mi, kimlere uygun değildir? Lamina öncesi bilmeniz gerekenler.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "Estetik Diş Hekimliği",
+    serviceSlug: "lamina-veneer",
+    whatsappMessage: "Merhaba, lamina için uygun olup olmadığımı öğrenmek istiyorum.",
+    content: `
+Kısa cevap: Lamina, dişin ön yüzünden genellikle yarım milimetre civarında ince bir mine tabakası aşındırılarak uygulanır. Bu aşındırma kalıcıdır; yani lamina geri alınabilen bir işlem değildir. Doğru endikasyonda ve iyi planlandığında dişe zarar vermez; ancak sağlıklı dişlere gereksiz yere yapılmamalıdır.
+
+## Lamina için diş ne kadar aşındırılır?
+
+Lamina, dişin ön yüzüne yapıştırılan ince porselen yapraklardır. Yeterli kalınlık ve doğal görünüm için dişin ön yüzünden genellikle 0,3–0,7 mm arası mine kaldırılır. Bazı vakalarda, örneğin dişler küçük veya arada boşluk varsa, çok az aşındırma ile veya aşındırmasız uygulama mümkün olabilir.
+
+## Lamina hangi durumlarda zarar verebilir?
+
+- Diş eti hastalığı veya çürük tedavi edilmeden uygulanırsa
+- Yoğun diş sıkma ve gıcırdatma kontrol altına alınmadan yapılırsa
+- Mine dokusu çok aşındırılır ve dentine kadar ilerlenirse
+- Kapanış (ısırma) ilişkisi değerlendirilmeden planlanırsa
+
+Bu nedenle lamina öncesi ağız sağlığı ve kapanış mutlaka değerlendirilir. Diş sıkma varsa [gece plağı](/hizmetler/gece-plagi-bruksizm) önerilir.
+
+> Lamina kalıcı bir işlemdir. Kararı acele vermemek ve sonucu önceden prova ile görmek önemlidir.
+
+## Lamina kimlere uygun değildir?
+
+- Dişlerinde büyük dolgular veya kırıklar olanlar (bu durumda [zirkonyum](/hizmetler/protez-zirkonyum) daha uygun olabilir)
+- Diş eti hastalığı tedavi edilmemiş olanlar
+- Çapraşıklığı belirgin olanlar (önce [şeffaf plak](/hizmetler/seffaf-plak-tedavisi) ile hizalama düşünülebilir)
+- Yalnızca renk değişikliği isteyenler (önce [beyazlatma](/hizmetler/dis-beyazlatma) denenebilir)
+
+## Aşındırmayı azaltmanın yolları
+
+Dijital gülüş tasarımı ve ağız içi prova, hangi dişten ne kadar aşındırma gerektiğini önceden belirlemeyi sağlar. Hafif çapraşıklıkta önce dişleri hizalamak da daha az aşındırma ile daha iyi sonuç verebilir.
+
+## Lamina ömrü ne kadar?
+
+İyi bakımla lamina uzun yıllar kullanılabilir. Ömrü; ağız hijyeni, diş sıkma alışkanlığı, beslenme ve düzenli kontrollere bağlıdır. Sert cisimleri (kalem, buz, kabuklu yemiş) ısırmaktan kaçınmak önerilir.
+
+## Dentakim'de lamina süreci
+
+Muayenede dişleriniz, diş eti sağlığınız ve kapanışınız değerlendirilir. Dijital tasarım ve prova ile yeni gülüşünüzü kalıcı işlemden önce görürsünüz. Ayrıntılar için [Lamina](/hizmetler/lamina-veneer) sayfamıza ve [Lamina mı Zirkonyum mu?](/blog/lamina-mi-zirkonyum-mu) yazımıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Lamina çıkarılırsa dişler eski haline döner mi?",
+        answer:
+          "Hayır. Lamina için yapılan aşındırma kalıcıdır. Lamina çıkarılırsa yerine yeni bir lamina veya farklı bir restorasyon yapılması gerekir.",
+      },
+      {
+        question: "Aşındırmasız lamina mümkün mü?",
+        answer:
+          "Dişler küçükse veya aralarında boşluk varsa bazı vakalarda çok az aşındırma ile ya da aşındırmasız uygulama mümkün olabilir. Uygunluk muayene ve dijital tasarım ile belirlenir.",
+      },
+      {
+        question: "Lamina takarken ağrı olur mu?",
+        answer:
+          "Aşındırma ve yapıştırma işlemleri genellikle lokal anestezi ile yapılır. İşlem sonrası birkaç gün hafif hassasiyet olabilir.",
+      },
+    ],
+  },
+  {
+    slug: "zirkonyum-kaplama-kac-yil-dayanir",
+    title: "Zirkonyum Kaplama Kaç Yıl Dayanır? Ömrünü Uzatan 7 Alışkanlık",
+    excerpt:
+      "Zirkonyum kaplamanın ömrünü belirleyen etkenler: ağız hijyeni, diş sıkma, diş eti sağlığı ve kontroller. Kaplamanın değişmesi gerektiğini gösteren işaretler.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "Protez",
+    serviceSlug: "protez-zirkonyum",
+    whatsappMessage: "Merhaba, zirkonyum kaplama hakkında bilgi almak ve muayene olmak istiyorum.",
+    content: `
+Kısa cevap: Doğru planlanmış ve iyi bakılan zirkonyum kaplamalar uzun yıllar kullanılabilir. Ömrü belirleyen asıl etken malzemenin kendisi değil; altındaki dişin ve diş etinin sağlığı, diş sıkma alışkanlığı ve düzenli kontrollerdir. Kaplama sağlam kalsa bile kenarında çürük veya diş eti çekilmesi oluşursa yenilenmesi gerekebilir.
+
+## Zirkonyum neden dayanıklıdır?
+
+Zirkonyum, yüksek kırılma dayanımına sahip bir seramiktir. Metal içermediği için diş eti kenarında koyu çizgi oluşturmaz ve doku ile uyumludur. Tek parça (monolitik) zirkonyum özellikle arka dişlerde çiğneme kuvvetlerine karşı dayanıklıdır.
+
+## Kaplamanın ömrünü kısaltan durumlar
+
+- **Kaplama kenarında çürük:** Kaplama çürümez, ancak altındaki doğal diş çürüyebilir.
+- **Diş eti hastalığı ve çekilmesi:** Kaplama kenarı açığa çıkabilir, estetik ve hassasiyet sorunu oluşabilir.
+- **Diş sıkma ve gıcırdatma:** Aşırı kuvvetler kırılma riskini artırabilir.
+- **Sert cisimleri ısırmak:** Buz, kalem, şişe kapağı gibi alışkanlıklar risk oluşturur.
+- **Kontrollerin aksatılması:** Küçük sorunlar fark edilmeden büyüyebilir.
+
+## Ömrünü uzatan 7 alışkanlık
+
+1. Günde iki kez, diş eti kenarına odaklanarak fırçalayın.
+2. Kaplamaların arasını diş ipi veya ara yüz fırçası ile temizleyin.
+3. Diş sıkıyorsanız [gece plağı](/hizmetler/gece-plagi-bruksizm) kullanın.
+4. Sert cisimleri dişlerinizle kırmayın.
+5. 6 ayda bir kontrol ve profesyonel temizlik yaptırın.
+6. Şekerli ve asitli içecekleri sık tüketmekten kaçının.
+7. Diş eti kanaması fark ederseniz kontrolü ertelemeyin.
+
+> Kaplama çevresinde hassasiyet, kötü koku, diş eti kanaması veya sallanma fark ederseniz kliniğinize başvurun.
+
+## Kaplamanın değişmesi gerektiğini gösteren işaretler
+
+- Kaplama kenarında renk değişikliği veya boşluk
+- Kaplamanın sallanması veya düşmesi
+- Diş eti çekilmesi nedeniyle kenarın görünmesi
+- Kaplamada çatlak veya kırık
+- Altındaki dişte ağrı
+
+## Eski metal porselen kaplamalar değiştirilmeli mi?
+
+Sorunsuz kullanılan bir kaplamanın yalnızca malzemesi nedeniyle değiştirilmesi her zaman gerekmez. Ancak diş eti kenarında koyu çizgi, estetik şikayet veya kenar sorunu varsa zirkonyum ile yenilenmesi düşünülebilir. Farklar için [Zirkonyum mu Porselen mi?](/blog/zirkonyum-mu-porselen-mi) yazımıza bakabilirsiniz.
+
+## Dentakim'de kontrol ve yenileme
+
+Mevcut kaplamalarınızın durumu muayene ve röntgen ile değerlendirilir. Yenileme gerekiyorsa seçenekler ve maliyet yazılı olarak paylaşılır. Ayrıntılar için [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Zirkonyum kaplama çürür mü?",
+        answer:
+          "Zirkonyumun kendisi çürümez; ancak kaplamanın altındaki doğal diş, özellikle kenar bölgesinde çürüyebilir. Bu yüzden düzenli temizlik ve kontrol önemlidir.",
+      },
+      {
+        question: "Zirkonyum kaplama kırılır mı?",
+        answer:
+          "Zirkonyum dayanıklı bir malzemedir; ancak yoğun diş sıkma veya sert cisimleri ısırma gibi durumlarda kırılma veya yüzeyde çatlama görülebilir.",
+      },
+    ],
+  },
+  {
+    slug: "seffaf-plak-tedavisi-kac-ay-surer",
+    title: "Şeffaf Plak Tedavisi Kaç Ay Sürer? Süreyi Etkileyen Etkenler",
+    excerpt:
+      "Şeffaf plak (aligner) tedavi süresi vakaya göre değişir. Hafif, orta ve ileri düzey çapraşıklıkta ortalama süreler, günlük kullanım ve pekiştirme dönemi.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "Ortodonti",
+    serviceSlug: "seffaf-plak-tedavisi",
+    whatsappMessage: "Merhaba, şeffaf plak tedavisi için uygun olup olmadığımı ve tedavi süresini öğrenmek istiyorum.",
+    content: `
+Kısa cevap: Şeffaf plak tedavisi hafif çapraşıklıklarda genellikle birkaç ay, orta düzey vakalarda yaklaşık 6–12 ay, daha karmaşık vakalarda 12 ay veya daha uzun sürebilir. Süreyi en çok etkileyen şey, plakların günde 20–22 saat düzenli takılmasıdır. Tedavi sonrası dişlerin yerinde kalması için pekiştirme (retansiyon) dönemi gerekir.
+
+## Tedavi süresini neler belirler?
+
+- **Çapraşıklığın derecesi:** Hafif dizilim bozuklukları daha kısa sürede düzelir.
+- **Kapanış sorunu:** Alt-üst çene ilişkisinin düzeltilmesi gerekiyorsa süre uzar.
+- **Günlük kullanım süresi:** Plakların gün içinde uzun süre çıkarılması tedaviyi geciktirir.
+- **Kontrollere düzenli gelme:** Plan zamanında güncellenmezse süre uzayabilir.
+- **İnce ayar (revizyon) plakları:** Bazı vakalarda tedavi sonunda ek plaklar gerekebilir.
+
+## Günde kaç saat takılmalı?
+
+Genellikle 20–22 saat. Plaklar yalnızca yemek yerken, su dışında içecek içerken ve dişleri fırçalarken çıkarılır. Her yeni plak setine geçişte 1–2 gün hafif baskı hissi normaldir.
+
+## Şeffaf plak mı, tel mi daha hızlı?
+
+Her iki yöntemde de süre, vakanın zorluğuna göre değişir. Şeffaf plak; görünmezlik, çıkarılabilirlik ve kolay temizlik avantajı sunar, ancak düzenli kullanım hastanın sorumluluğundadır. Ayrıntılı karşılaştırma için [Şeffaf Plak mı Tel mi?](/blog/seffaf-plak-mi-tel-mi) yazımıza bakabilirsiniz.
+
+> Tedavi süresi, dijital planlama sonrası size özel olarak belirlenir. Burada verilen süreler genel bilgi içindir.
+
+## Tedaviden sonra ne olur?
+
+Dişler tedavi sonrası eski konumuna dönme eğilimindedir. Bu nedenle pekiştirme plakları (genellikle geceleri) veya dişlerin arkasına yapıştırılan ince teller kullanılır. Pekiştirme dönemi ihmal edilirse dişlerde yeniden kayma görülebilir.
+
+## Yetişkinler şeffaf plak kullanabilir mi?
+
+Evet. Diş ve diş eti sağlığı uygunsa ortodontik tedavi için üst yaş sınırı yoktur. Birçok yetişkin, iş ve sosyal yaşamında fark edilmediği için şeffaf plağı tercih eder. Şeffaf plak sistemleri hakkında bilgi için [Invisalign Nedir?](/blog/invisalign-nedir-seffaf-plak-markalari) yazımıza bakabilirsiniz.
+
+## Dentakim'de şeffaf plak süreci
+
+1. Ortodontik muayene, röntgen ve fotoğraflar.
+2. Dijital ölçü ve tedavi simülasyonu.
+3. Tahmini süre, plak sayısı ve maliyetin yazılı olarak paylaşılması.
+4. Plakların teslimi ve düzenli kontroller.
+5. Tedavi sonunda pekiştirme planı.
+
+Ortodonti tedavilerimiz ortodontist hekimimiz tarafından planlanır. Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Şeffaf plak tedavisi en kısa kaç ay sürer?",
+        answer:
+          "Hafif dizilim bozukluklarında birkaç ay içinde tamamlanabilir. Kesin süre dijital planlama sonrası belirlenir.",
+      },
+      {
+        question: "Plakları takmayı unutursam ne olur?",
+        answer:
+          "Plaklar gün içinde uzun süre takılmazsa dişler planlanan hareketi yapamaz ve tedavi uzayabilir. Bazı durumlarda yeni ölçü ve plan gerekebilir.",
+      },
+      {
+        question: "Tedavi bitince dişler geri kayar mı?",
+        answer:
+          "Pekiştirme plakları veya sabit pekiştirme teli kullanılmazsa dişler eski konumuna dönme eğilimi gösterebilir. Bu yüzden tedavi sonrası pekiştirme önemlidir.",
+      },
+    ],
+  },
+  {
+    slug: "on-disler-arasi-bosluk-nasil-kapatilir",
+    title: "Ön Dişler Arası Boşluk Nasıl Kapatılır? Bonding, Lamina, Plak",
+    excerpt:
+      "Ön dişler arasındaki boşluk (diastema) neden olur ve nasıl kapatılır? Bonding, lamina ve şeffaf plak seçeneklerinin farkları ve hangisinin kime uygun olduğu.",
+    date: "2026-12-09",
+    readTime: "6 dk",
+    category: "Estetik Diş Hekimliği",
+    serviceSlug: "gulus-tasarimi",
+    whatsappMessage: "Merhaba, ön dişlerimin arasındaki boşluğun kapatılması hakkında bilgi almak istiyorum.",
+    content: `
+Kısa cevap: Ön dişler arasındaki boşluk (diastema) üç temel yöntemle kapatılabilir: küçük boşluklar için tek seansta uygulanan kompozit bonding, renk ve form değişikliği de isteniyorsa lamina, dişlerin konumunun düzeltilmesi gerekiyorsa şeffaf plak veya tel tedavisi. Hangisinin uygun olduğu boşluğun büyüklüğüne, nedenine ve diğer dişlerin durumuna bağlıdır.
+
+## Ön dişler arasında boşluk neden olur?
+
+- Dişlerin çene boyutuna göre küçük olması
+- Üst dudağı diş etine bağlayan bağın (frenulum) kalın veya aşağıda olması
+- Eksik veya küçük yan dişler
+- Dil itme veya parmak emme gibi alışkanlıklar
+- Diş eti hastalığı nedeniyle dişlerin yer değiştirmesi
+
+Sonradan ortaya çıkan veya büyüyen boşluklar diş eti hastalığının işareti olabilir. Bu durumda önce diş eti tedavisi gerekir.
+
+## Kapatma yöntemleri
+
+- **Bonding (kompozit):** Diş renginde dolgu malzemesi ile boşluk kapatılır. Genellikle tek seansta, diş aşındırmadan veya çok az aşındırarak yapılır. Zamanla renk değişimi olabilir ve yenileme gerekebilir. Ayrıntılar [Bonding Nedir?](/blog/bonding-nedir) yazımızda.
+- **Lamina:** İnce porselen yapraklar ile boşluk kapatılır; aynı zamanda renk ve form da düzeltilebilir. Porselen renk değişimine karşı daha dirençlidir. [Lamina](/hizmetler/lamina-veneer) sayfamıza bakabilirsiniz.
+- **Şeffaf plak veya tel:** Dişlerin kendisi hareket ettirilerek boşluk kapatılır. Dişlere bir şey eklenmez; ancak tedavi süresi daha uzundur. [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) sayfamızda ayrıntılar var.
+
+## Hangi yöntem kime uygun?
+
+- Tek ve küçük bir boşluk varsa ve dişlerin rengi, formu iyi ise bonding genellikle yeterlidir.
+- Boşlukla birlikte renk ve form da değiştirilmek isteniyorsa lamina düşünülebilir.
+- Birden fazla diş arasında boşluk veya kapanış sorunu varsa ortodontik tedavi önerilir.
+- Bazı vakalarda yöntemler birleştirilir: önce plak ile dişler toplanır, ardından küçük bonding veya lamina ile form düzeltilir.
+
+> Boşluk kapatıldıktan sonra yeniden açılmaması için nedeninin (frenulum, alışkanlık, diş eti) değerlendirilmesi önemlidir.
+
+## Dentakim'de nasıl planlanır?
+
+Muayenede boşluğun nedeni, diş eti sağlığınız ve kapanışınız değerlendirilir. Seçenekler; süre, aşındırma ihtiyacı ve maliyetleri ile birlikte anlatılır. Gülüşünüzün bütününe uygun bir plan için [Gülüş Tasarımı](/hizmetler/gulus-tasarimi) sayfamıza da göz atabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Diş arası boşluk tek seansta kapatılır mı?",
+        answer:
+          "Küçük boşluklar uygun vakalarda kompozit bonding ile tek seansta kapatılabilir. Lamina birkaç seans, ortodontik tedavi ise aylar sürer.",
+      },
+      {
+        question: "Bonding mi lamina mı daha uzun ömürlü?",
+        answer:
+          "Porselen lamina renk değişimine ve aşınmaya karşı genellikle daha dirençlidir. Bonding ise daha az müdahale gerektirir ancak zamanla cila veya yenileme gerekebilir.",
+      },
+    ],
+  },
 ];
