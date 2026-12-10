@@ -28,7 +28,7 @@ export const INSTAGRAM_REELS: InstagramReel[] = [
   {
     code: "DfCWzcNKgLq",
     topic: "Lamina mı, zirkonyum mu?",
-    blogSlugs: ["lamina-mi-zirkonyum-mu", "zirkonyum-mu-porselen-mi", "estetik-dis-hekimligi-nedir"],
+    blogSlugs: ["lamina-mi-zirkonyum-mu", "zirkonyum-mu-porselen-mi", "estetik-dis-hekimligi-nedir", "lamina-dislere-zarar-verir-mi", "zirkonyum-kaplama-kac-yil-dayanir"],
     serviceSlugs: ["lamina-veneer", "protez-zirkonyum", "gulus-tasarimi"],
   },
   {

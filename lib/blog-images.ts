@@ -40,6 +40,18 @@ const BY_SLUG: Record<string, StockPhoto> = {
   "bonding-nedir": B["dis-modeli"],
   "dis-tasi-temizligi-zararli-mi": B.unit,
   "invisalign-nedir-seffaf-plak-markalari": T["seffaf-plak-tedavisi"],
+  "implant-fiyatlari-neye-gore-degisir": B.rontgen,
+  "zirkonyum-kaplama-fiyati-neye-gore-degisir": T["protez-zirkonyum"],
+  "gulus-tasarimi-fiyati-neye-gore-degisir": T["gulus-tasarimi"],
+  "implant-agrili-mi": B.unit,
+  "tek-gunde-implant-mumkun-mu": T["implant-tedavisi"],
+  "implant-yas-siniri": B["hekim-hasta"],
+  "seker-hastasi-implant-yaptirabilir-mi": B.muayene,
+  "takma-disten-sabit-dise-gecis": T["hibrit-protez"],
+  "lamina-dislere-zarar-verir-mi": T["lamina-veneer"],
+  "zirkonyum-kaplama-kac-yil-dayanir": B["dis-fircasi"],
+  "seffaf-plak-tedavisi-kac-ay-surer": B["seffaf-plak"],
+  "on-disler-arasi-bosluk-nasil-kapatilir": B.gulumseme,
 };
 
 const FALLBACK = Object.values(B);
