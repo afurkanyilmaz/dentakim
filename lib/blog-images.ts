@@ -52,6 +52,14 @@ const BY_SLUG: Record<string, StockPhoto> = {
   "zirkonyum-kaplama-kac-yil-dayanir": B["dis-fircasi"],
   "seffaf-plak-tedavisi-kac-ay-surer": B["seffaf-plak"],
   "on-disler-arasi-bosluk-nasil-kapatilir": B.gulumseme,
+  "kanal-tedavisi-mi-dis-cekimi-mi": T["kanal-tedavisi"],
+  "kirik-dis-tedavisi": B["dis-modeli"],
+  "disler-neden-sararir": T["dis-beyazlatma"],
+  "yetiskinlerde-ortodonti": B.braket,
+  "yirmilik-dis-cekilmeli-mi": T["agiz-dis-cene-cerrahisi"],
+  "hamilelikte-dis-tedavisi": B["hekim-hasta"],
+  "sut-disi-curugu-tedavi-edilmeli-mi": T["cocuk-dis-hekimligi"],
+  "implant-cevresi-iltihabi": B.rontgen,
 };
 
 const FALLBACK = Object.values(B);
