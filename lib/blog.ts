@@ -1,5 +1,8 @@
 export type BlogFAQ = { question: string; answer: string };
 
+/** Yazıda yararlanılan dış kaynak; sayfa sonunda ve şemada (citation) gösterilir. */
+export type BlogSource = { title: string; publisher: string; url: string };
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -19,6 +22,8 @@ export type BlogPost = {
   whatsappMessage?: string;
   /** Yazı sonunda gösterilen ve FAQPage şemasına giren sorular. */
   faqs?: BlogFAQ[];
+  /** Dış kaynaklar; yalnızca gerçekten kontrol edilmiş sayfalar eklenir. */
+  sources?: BlogSource[];
   /**
    * İçerik. Satır başına bir blok:
    *   "## Başlık"  → h2
@@ -1771,6 +1776,7 @@ Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) ve [
     excerpt:
       "İmplant fiyatını belirleyen etkenler: implant sayısı, marka, kemik grefti, üst yapı malzemesi ve geçici diş. Teklifleri doğru karşılaştırmak için kontrol listesi.",
     date: "2026-12-09",
+    updatedAt: "2026-12-22",
     readTime: "8 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -1809,7 +1815,7 @@ Köprünün başlangıç maliyeti çoğu zaman daha düşük görünür; ancak k
 
 ## Taksit ve ödeme planı mümkün mü?
 
-İmplant tedavisi aşamalı ilerlediği için ödemeler de çoğu zaman aşamalara bölünebilir. Güncel ödeme seçenekleri için [Fiyatlar](/fiyatlar) sayfamıza bakabilir veya bizi arayabilirsiniz.
+Güncel ödeme seçenekleri için [Fiyatlar](/fiyatlar) sayfamıza bakabilir veya bizi arayabilirsiniz.
 
 ## Dentakim'de fiyat nasıl belirlenir?
 
@@ -1966,6 +1972,7 @@ Hazırlık gerektirmeyen vakalarda süreç genellikle 1–2 hafta içinde tamaml
     excerpt:
       "İmplant işlemi lokal anestezi altında yapılır. İşlem sırasında ve sonraki günlerde ne hissedilir, şişlik ne kadar sürer, ağrıyı azaltmak için neler yapılır?",
     date: "2026-12-09",
+    updatedAt: "2026-12-22",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -1973,7 +1980,7 @@ Hazırlık gerektirmeyen vakalarda süreç genellikle 1–2 hafta içinde tamaml
     content: `
 Kısa cevap: İmplant işlemi lokal anestezi altında yapılır; işlem sırasında ağrı hissedilmez, yalnızca baskı ve titreşim hissi olabilir. Anestezi geçtikten sonra ilk 2–3 gün hafif ağrı ve şişlik görülebilir; bu genellikle hekimin önerdiği ağrı kesicilerle kontrol altına alınır ve birkaç gün içinde azalır.
 
-İmplant tedavisini erteleyen hastaların en sık nedeni ağrı korkusudur. Oysa birçok hasta, tek bir implantın yerleştirilmesini diş çekiminden daha rahat geçtiğini ifade eder. Hissedilenler; implant sayısına, kemik grefti yapılıp yapılmadığına ve kişinin ağrı eşiğine göre değişir.
+Ağrı korkusu, implant tedavisinin ertelenmesinin yaygın nedenlerinden biridir. Hissedilenler; implant sayısına, kemik grefti yapılıp yapılmadığına ve kişinin ağrı eşiğine göre değişir.
 
 ## İşlem sırasında ne hissedilir?
 
@@ -2095,6 +2102,7 @@ Muayenede kemik durumunuz değerlendirilir; gerekirse görüntüleme merkezinde 
     excerpt:
       "İmplant için üst yaş sınırı yoktur; belirleyici olan genel sağlık ve kemik durumudur. Gençlerde alt yaş sınırı ve ileri yaşta dikkat edilmesi gerekenler.",
     date: "2026-12-09",
+    updatedAt: "2026-12-22",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -2108,7 +2116,7 @@ Kısa cevap: İmplant için bir üst yaş sınırı yoktur. Belirleyici olan ya�
 
 ## İleri yaşta implant yapılabilir mi?
 
-Evet. 60, 70 ve 80 yaşlarında implant tedavisi yapılan çok sayıda hasta vardır. İleri yaşta özellikle şu konular değerlendirilir:
+Evet, genel sağlık ve kemik durumu uygunsa yapılabilir. İleri yaşta özellikle şu konular değerlendirilir:
 
 - **Genel sağlık:** Kalp hastalığı, diyabet, tansiyon gibi durumlar kontrol altında olmalıdır.
 - **Kullanılan ilaçlar:** Kan sulandırıcılar ve kemik erimesi (osteoporoz) ilaçları planlamayı etkileyebilir. Kullandığınız tüm ilaçları hekiminize mutlaka bildirin.
@@ -2158,12 +2166,13 @@ Muayenede genel sağlık geçmişiniz ve ilaçlarınız sorulur, kemik durumunuz
     excerpt:
       "Kontrol altındaki diyabet çoğu zaman implant için engel değildir. Diyabet ve sigaranın implant iyileşmesine etkisi, tedavi öncesi ve sonrası dikkat edilecekler.",
     date: "2026-12-09",
+    updatedAt: "2026-12-22",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
     whatsappMessage: "Merhaba, diyabetim var. İmplant için uygun olup olmadığımı öğrenmek istiyorum.",
     content: `
-Kısa cevap: Kan şekeri kontrol altında olan diyabet hastalarına implant yapılabilir. Kontrolsüz diyabet ve yoğun sigara kullanımı ise iyileşmeyi yavaşlatır ve implantın kemikle kaynaşma riskini artırır. Bu yüzden tedavi öncesi güncel kan değerleriniz ve alışkanlıklarınız değerlendirilir.
+Kısa cevap: Kan şekeri kontrol altında olan diyabet hastalarına implant yapılabilir. Kontrolsüz diyabet ve yoğun sigara kullanımı ise iyileşmeyi yavaşlatır ve implantın kemikle kaynaşmama riskini artırır. Bu yüzden tedavi öncesi güncel kan değerleriniz ve alışkanlıklarınız değerlendirilir.
 
 ## Diyabet implantı nasıl etkiler?
 
@@ -2533,6 +2542,612 @@ Muayenede boşluğun nedeni, diş eti sağlığınız ve kapanışınız değerl
         question: "Bonding mi lamina mı daha uzun ömürlü?",
         answer:
           "Porselen lamina renk değişimine ve aşınmaya karşı genellikle daha dirençlidir. Bonding ise daha az müdahale gerektirir ancak zamanla cila veya yenileme gerekebilir.",
+      },
+    ],
+  },
+  {
+    slug: "kanal-tedavisi-mi-dis-cekimi-mi",
+    title: "Kanal Tedavisi mi Diş Çekimi mi? Dişi Kurtarmak Ne Zaman Mümkün",
+    excerpt:
+      "Kanal tedavisi ile diş çekimi arasındaki farklar, dişin kurtarılabildiği ve çekimin gerektiği durumlar, çekim sonrası implant ve köprü seçenekleri.",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Kanal Tedavisi",
+    serviceSlug: "kanal-tedavisi",
+    whatsappMessage: "Merhaba, dişimin kurtarılıp kurtarılamayacağını öğrenmek için muayene olmak istiyorum.",
+    content: `
+Kısa cevap: Diş sağlam biçimde onarılabiliyorsa öncelik genellikle kanal tedavisiyle doğal dişi korumaktır. Kırık diş etinin altına iniyorsa, geriye restorasyonu taşıyacak yeterli doku kalmadıysa veya kemik desteği çok azaldıysa çekim gerekebilir. Karar muayene ve röntgenle verilir.
+
+## Neden önce dişi korumak düşünülür?
+
+Kanal tedavisinde dişin içindeki iltihaplı veya enfekte doku temizlenir, kanallar doldurulur ve diş yeniden kapatılır. Böylece kendi kökünüz yerinde kalır. Çekilen dişin yeri ise çoğu zaman implant veya köprüyle tamamlanır; boşluk uzun süre bırakılırsa komşu dişler o yöne doğru kayabilir.
+
+## Diş hangi durumda kurtarılabilir?
+
+- Çürük ilerlemiş olsa da dolgu veya kaplamayı taşıyacak sağlam diş dokusu varsa
+- Kök boyunca uzanan bir kırık yoksa
+- Dişi çevreleyen kemik ve diş eti desteği yeterliyse
+- Kanallara ulaşılıp temizlenebiliyorsa
+
+## Çekim ne zaman gündeme gelir?
+
+- Kök dikey olarak kırılmışsa
+- Çürük veya kırık, dişin onarılamayacağı kadar derine iniyorsa
+- İleri diş eti hastalığı nedeniyle diş belirgin biçimde sallanıyorsa
+- Önceki tedaviler sonuç vermemişse ve yenileme uygun görülmüyorsa
+
+## Ağrı geçti, yine de tedavi gerekir mi?
+
+Evet, muayene gerekir. Şiddetli ağrının kendiliğinden kesilmesi iyileşme anlamına gelmeyebilir; dişin siniri canlılığını yitirmiş, enfeksiyon ise sürüyor olabilir. Ağrı kesici ve antibiyotik kullanmak da kaynağı ortadan kaldırmaz.
+
+> Yüzde yayılan şişlik, ateş, yutma veya nefes alma güçlüğü varsa beklemeden acil sağlık hizmetine başvurun.
+
+## Kanal tedavisinden sonra kaplama gerekir mi?
+
+Her zaman değil. Az doku kaybı olan ön dişlerde dolgu yeterli olabilir. Arka dişlerde çiğneme kuvveti daha yüksek olduğu için, kaybedilen dokuya göre [zirkonyum kaplama](/hizmetler/protez-zirkonyum) gibi dişi saran bir restorasyon önerilebilir.
+
+## Çekim kaçınılmazsa sonraki adım nedir?
+
+Çekimden önce boşluğun nasıl tamamlanacağını konuşmak planı kolaylaştırır. Komşu dişlerin durumu, kemik ve genel sağlık değerlendirilir. İki temel seçeneği [İmplant mı Köprü mü?](/blog/implant-mi-kopru-mu) yazımızda karşılaştırdık.
+
+## Muayenede hangi soruları sormalı?
+
+1. Dişim onarılabilir mi, uzun vadede beklentiniz nedir?
+2. Kanal tedavisinden sonra dolgu mu kaplama mı gerekecek?
+3. Çekilirse boşluk nasıl ve ne zaman tamamlanacak?
+4. İki seçeneğin toplam süresi ve maliyeti nasıl değişiyor?
+
+İşlemin aşamaları için [Kanal Tedavisi](/hizmetler/kanal-tedavisi) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Çekim kanal tedavisinden daha mı ucuz?",
+        answer:
+          "Yalnızca işlem olarak bakıldığında öyle görünebilir. Karşılaştırmaya, çekilen dişin yerine yapılacak implant veya köprünün maliyetini de eklemek gerekir.",
+      },
+      {
+        question: "Kanal tedavili diş yeniden ağrıyabilir mi?",
+        answer:
+          "Evet. Yeni çürük, sızıntı, kırık veya kanalda kalan enfeksiyon ağrıya yol açabilir. Bu durumda kanal tedavisinin yenilenmesi ya da başka seçenekler değerlendirilir.",
+      },
+    ],
+    sources: [
+      {
+        title: "Root Canal vs Extraction",
+        publisher: "American Association of Endodontists",
+        url: "https://www.aae.org/patients/root-canal-treatment/what-is-a-root-canal/root-canal-vs-extraction/",
+      },
+      {
+        title: "Root canal treatment",
+        publisher: "NHS 111 Wales",
+        url: "https://111.wales.nhs.uk/Rootcanaltreatment/",
+      },
+    ],
+  },
+  {
+    slug: "kirik-dis-tedavisi",
+    title: "Kırık Diş Nasıl Tedavi Edilir? İlk Yapılacaklar ve Seçenekler",
+    excerpt:
+      "Dişiniz kırıldığında ilk ne yapmalısınız? Küçük kırıktan kök kırığına tedavi seçenekleri: bonding, dolgu, lamina, kaplama ve kanal tedavisi.",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Acil Diş Tedavisi",
+    serviceSlug: "dis-dolgusu",
+    whatsappMessage: "Merhaba, dişim kırıldı. En yakın uygun randevu için bilgi almak istiyorum.",
+    content: `
+Kısa cevap: Kırılan parçayı bulursanız sütün içinde saklayın ve yanınızda getirin; bazı durumlarda yapıştırılabilir. Tedavi, kırığın derinliğine göre değişir: küçük kırıklarda bonding veya dolgu, büyük kayıplarda kaplama, sinire ulaşan kırıklarda kanal tedavisi gerekebilir.
+
+## Diş kırılınca ilk ne yapmalı?
+
+1. Ağzınızı ılık suyla nazikçe çalkalayın.
+2. Kırık parçayı bulursanız sütte saklayın.
+3. Kanama varsa temiz bir gazlı bezle hafifçe bastırın.
+4. O tarafla çiğnemeyin; çok sıcak ve soğuktan kaçının.
+5. Aynı gün diş hekiminizi arayın.
+
+> Dişin üzerine aspirin veya kolonya koymayın; diş etini tahriş edebilir. Çarpma sonrası bilinç kaybı, kusma veya şiddetli baş ağrısı varsa önce acil servise gidin.
+
+## Diş tamamen yerinden çıktıysa ne yapmalı?
+
+Kalıcı dişte süre çok önemlidir. Dişi kökünden değil taç kısmından tutun. Kirliyse ovmadan, kısa süre süt veya suyla durulayın. Mümkünse yuvasına yerleştirip temiz bir beze hafifçe ısırın; mümkün değilse sütün içinde taşıyın ve ideal olarak 30 dakika içinde bir diş hekimine ulaşın. Yerinden çıkan süt dişi ise yuvasına geri konmaz, çünkü alttaki kalıcı dişe zarar verebilir.
+
+## Kırığa göre tedavi seçenekleri
+
+- **Yalnızca minede küçük kırık:** Kenar düzeltilebilir veya [bonding](/blog/bonding-nedir) ile tamamlanabilir.
+- **Orta büyüklükte kırık:** Kompozit [dolgu](/hizmetler/dis-dolgusu) yapılabilir; ön dişte uygun durumda [lamina](/hizmetler/lamina-veneer) değerlendirilir.
+- **Büyük doku kaybı:** Dişi saran bir [kaplama](/hizmetler/protez-zirkonyum) gerekebilir.
+- **Sinire ulaşan kırık:** Önce [kanal tedavisi](/hizmetler/kanal-tedavisi), ardından dolgu veya kaplama planlanabilir.
+- **Kök boyunca kırık:** Diş korunamayabilir; çekim sonrası implant veya köprü konuşulur.
+
+## Ağrımıyorsa beklenebilir mi?
+
+Ağrı olmaması kırığın önemsiz olduğunu göstermez. Çatlak diş kemik gibi kendiliğinden kaynaşmaz ve zamanla ilerleyebilir. Isırırken gelen kısa ve keskin ağrı, gözle görülmeyen bir çatlağın işareti olabilir.
+
+## Dişler neden kırılır?
+
+- Çarpma ve spor yaralanmaları
+- Sert cisim veya kabuklu yemiş ısırma
+- Büyük eski dolgular ve derin çürükler
+- [Diş sıkma ve gıcırdatma](/blog/dis-sikma-bruksizm-gece-plagi)
+
+Sıkma alışkanlığı varsa onarımın yanında nedenin de ele alınması gerekir; aksi halde yeni restorasyon da kırılabilir.
+
+## Kliniğe gelmeden önce
+
+Kırığın ne zaman ve nasıl olduğunu, ağrının ne zaman geldiğini not edin. Telefonla aradığınızda bu bilgileri paylaşmanız, durumun ne kadar acil olduğunu değerlendirmemize yardımcı olur.
+    `.trim(),
+    faqs: [
+      {
+        question: "Kırılan diş parçası yapıştırılabilir mi?",
+        answer:
+          "Parça bütün ve uygun durumdaysa bazı vakalarda yapıştırılabilir. Parçayı sütte saklayıp en kısa sürede hekime götürün.",
+      },
+      {
+        question: "Kırık diş kendiliğinden iyileşir mi?",
+        answer:
+          "Hayır. Diş dokusu kemik gibi kaynaşmaz. Küçük kırıklar şikâyet yaratmasa da çatlak veya çürük açısından kontrol edilmelidir.",
+      },
+    ],
+    sources: [
+      {
+        title: "Chipped, broken or cracked tooth",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/",
+      },
+      {
+        title: "Knocked Out Teeth",
+        publisher: "American Association of Endodontists",
+        url: "https://www.aae.org/patients/dental-symptoms/knocked-out-teeth/",
+      },
+      {
+        title: "Cracked Teeth",
+        publisher: "American Association of Endodontists",
+        url: "https://www.aae.org/patients/dental-symptoms/cracked-teeth/",
+      },
+    ],
+  },
+  {
+    slug: "disler-neden-sararir",
+    title: "Dişler Neden Sararır? Nedene Göre Beyazlatma Seçenekleri",
+    excerpt:
+      "Diş sararmasının nedenleri: çay, kahve, sigara, yaş, ilaçlar ve travma. Hangi lekede temizlik, hangisinde beyazlatma, bonding veya lamina düşünülür?",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Diş Beyazlatma",
+    serviceSlug: "dis-beyazlatma",
+    whatsappMessage: "Merhaba, dişlerimdeki sararma için hangi yöntemin uygun olduğunu öğrenmek istiyorum.",
+    content: `
+Kısa cevap: Dişler ya dış yüzeyde biriken lekeler (çay, kahve, sigara) ya da dişin iç yapısındaki değişiklikler (yaş, travma, bazı ilaçlar) nedeniyle sararır. Yüzey lekelerinde profesyonel temizlik yeterli olabilir; içten gelen renk değişikliklerinde beyazlatma, bonding veya lamina değerlendirilir.
+
+## Dıştan gelen lekeler nelerdir?
+
+- Çay, kahve, kırmızı şarap ve koyu renkli gıdalar
+- Sigara ve diğer tütün ürünleri
+- Üzerinde leke tutan plak ve diş taşı
+
+Bu lekeler mine yüzeyindedir. Bu yüzden ilk adım çoğu zaman [diş taşı temizliği](/blog/dis-tasi-temizligi-zararli-mi) ve cilalamadır.
+
+## İçten gelen renk değişikliği neden olur?
+
+- **Yaş:** Mine zamanla incelir ve alttaki daha sarı dentin tabakası görünür hale gelir.
+- **Travma:** Darbe alan tek bir diş zamanla grileşebilir.
+- **İlaçlar:** Çocuklukta kullanılan bazı antibiyotikler kalıcı renk değişikliği bırakabilir.
+- **Kanal tedavisi:** Bazı dişler tedaviden sonra koyulaşabilir.
+- **Genetik:** Doğal diş rengi kişiden kişiye değişir.
+
+> Tek bir dişiniz grileştiyse bunu yalnızca estetik sorun saymayın. Sinirin canlılığını yitirdiğini gösterebilir; muayene gerekir.
+
+## Hangi durumda hangi yöntem?
+
+- **Yüzey lekesi:** Profesyonel temizlik
+- **Genel sararma, sağlıklı dişler:** [Diş beyazlatma](/hizmetler/dis-beyazlatma)
+- **Kanal tedavili tek koyu diş:** Uygun vakada dişin içinden beyazlatma
+- **Küçük leke veya form bozukluğu:** [Bonding](/blog/bonding-nedir)
+- **Beyazlatmaya yanıt vermeyen belirgin renklenme:** [Lamina](/hizmetler/lamina-veneer) veya kaplama
+
+## Dolgu ve kaplamalar beyazlar mı?
+
+Hayır. Beyazlatma yalnızca doğal diş dokusunda etkilidir. Ön dişlerinizde dolgu veya kaplama varsa beyazlatma sonrası renk farkı oluşabilir ve bunların yenilenmesi gündeme gelebilir. Bu nedenle sıralama önemlidir: önce beyazlatma, sonra yeni restorasyon.
+
+## Karbonat ve limon işe yarar mı?
+
+Limon asitlidir ve mineyi aşındırabilir. Aşındırıcı tozlarla sert fırçalama da mineye zarar verebilir. Mine incelince alttaki sarı tabaka daha çok görünür; yani amaçlananın tersi olabilir.
+
+## Sararmayı azaltmak için ne yapılabilir?
+
+1. Çay ve kahveden sonra ağzınızı suyla çalkalayın.
+2. Günde iki kez florürlü macunla, yumuşak fırçayla fırçalayın.
+3. Diş aralarını her gün temizleyin.
+4. Tütün ürünlerini bırakın.
+5. Hekiminizin önerdiği aralıklarla kontrole gelin.
+
+Seansların nasıl ilerlediğini [Diş Beyazlatma Nasıl Yapılır?](/blog/dis-beyazlatma-nasil-yapilir) yazımızda anlattık.
+    `.trim(),
+    faqs: [
+      {
+        question: "Beyazlatma sonrası dişler yeniden sararır mı?",
+        answer:
+          "Zamanla renk bir miktar geri dönebilir. Bu süre beslenme, tütün kullanımı ve ağız bakımına göre değişir.",
+      },
+      {
+        question: "Fırçaladığım halde dişlerim neden sarı?",
+        answer:
+          "Doğal diş renginiz, yaş veya içten gelen renk değişikliği neden olabilir. Fırçalama yalnızca yüzeydeki birikimi temizler.",
+      },
+    ],
+    sources: [
+      {
+        title: "Tooth Discoloration: Causes & Treatment",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/symptoms/10958-tooth-discoloration",
+      },
+    ],
+  },
+  {
+    slug: "yetiskinlerde-ortodonti",
+    title: "Yetişkinlerde Ortodonti: 30, 40 Yaşından Sonra Diş Teli",
+    excerpt:
+      "Yetişkinlikte diş teli veya şeffaf plak takılır mı? Yaş sınırı, diş eti sağlığının önemi, çocuklardan farkları ve görünmeyen seçenekler.",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Ortodonti",
+    serviceSlug: "ortodonti",
+    whatsappMessage: "Merhaba, yetişkin ortodonti tedavisi için muayene randevusu almak istiyorum.",
+    content: `
+Kısa cevap: Ortodontik tedavi için üst yaş sınırı yoktur. Belirleyici olan yaş değil, dişlerin, diş etinin ve kemik desteğinin sağlığıdır. Yetişkinlerde tel ve şeffaf plak kullanılabilir; çene büyümesi tamamlandığı için bazı iskeletsel sorunlarda ek tedavi gerekebilir.
+
+## Yetişkin tedavisi çocuklardan neden farklı?
+
+- **Büyüme tamamlanmıştır:** Çene kemiği yönlendirilemez; belirgin iskeletsel sorunlarda cerrahi destek konuşulabilir.
+- **Hareket daha yavaş olabilir:** Süre vakanın zorluğuna göre değişir.
+- **Mevcut tedaviler vardır:** Kaplama, köprü, implant veya eksik dişler plana dahil edilir.
+- **Diş eti öne çıkar:** Aktif diş eti hastalığı tedavi edilmeden dişler hareket ettirilmez.
+
+## Hangi seçenekler var?
+
+- **Şeffaf plak:** Çıkarılabilir ve az fark edilir; başarısı düzenli takmaya bağlıdır. Ayrıntılar [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) sayfamızda.
+- **Porselen (seramik) braket:** Diş renginde olduğu için metal kadar dikkat çekmez.
+- **Metal braket:** Geniş bir vaka grubunda kullanılır.
+
+Hangi seçeneğin sunulabileceği muayenede netleşir. İki ana yöntemi [Şeffaf Plak mı Tel mi?](/blog/seffaf-plak-mi-tel-mi) yazımızda karşılaştırdık.
+
+## Yalnızca estetik için mi yapılır?
+
+Hayır. Çapraşık dişlerin arasını temizlemek zordur; kapanış bozuklukları da bazı dişlere fazla yük bindirebilir. İmplant veya köprü öncesinde, boşluğa doğru eğilmiş dişleri dikleştirmek için de ortodonti gerekebilir.
+
+## Kaplamadan önce ortodonti düşünülmeli mi?
+
+Çapraşıklık belirginse evet, konuşulmalıdır. Dişleri önce hizalamak, [gülüş tasarımında](/hizmetler/gulus-tasarimi) gereken aşındırmayı azaltabilir. Bazı hastalar hizalama sonrasında kaplamaya hiç ihtiyaç duymayabilir.
+
+> İmplantlar ortodontiyle hareket ettirilemez. Hem implant hem ortodonti gerekiyorsa sıralama baştan planlanmalıdır.
+
+## Tedavi ne kadar sürer?
+
+Hafif düzensizlikler aylar içinde düzelebilirken kapsamlı tedaviler yaklaşık iki yılı bulabilir. Tedavi bitince dişlerin geri kaymaması için pekiştirme apareyi kullanılır.
+
+## İlk muayenede ne yapılır?
+
+1. Diş ve diş eti sağlığı kontrol edilir.
+2. Röntgen ve ölçü ile dizilim ve kapanış incelenir.
+3. Uygun seçenekler, süreleri ve sınırlarıyla anlatılır.
+4. Önce yapılması gereken dolgu veya diş eti tedavisi varsa belirlenir.
+
+Genel bilgi için [Ortodonti](/hizmetler/ortodonti) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "50 yaşında diş teli takılır mı?",
+        answer:
+          "Diş, diş eti ve kemik desteği uygunsa takılabilir. Yaş tek başına engel değildir.",
+      },
+      {
+        question: "Ağzımda implant varken ortodonti yapılabilir mi?",
+        answer:
+          "İmplant hareket ettirilemez, ancak çevresindeki doğal dişler için plan yapılabilir. Karar implantın konumuna göre verilir.",
+      },
+    ],
+    sources: [
+      {
+        title: "1 in 3 Orthodontic Patients is an Adult",
+        publisher: "American Association of Orthodontists",
+        url: "https://aaoinfo.org/blog/number-of-adults-seeing-an-orthodontist-is-at-an-all-time-high/",
+      },
+      {
+        title: "Dental Braces: Types, Uses, Care",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/24601-teeth-braces",
+      },
+    ],
+  },
+  {
+    slug: "yirmilik-dis-cekilmeli-mi",
+    title: "Yirmilik Diş Çekilmeli mi? Hangi Durumda Beklenebilir",
+    excerpt:
+      "Her yirmilik diş çekilmez. Çekim gerektiren durumlar, gömülü ama sorunsuz dişlerde takip ve tekrarlayan diş eti iltihabında ne yapılacağı.",
+    date: "2026-12-22",
+    readTime: "3 dk",
+    category: "Ağız Cerrahisi",
+    serviceSlug: "agiz-dis-cene-cerrahisi",
+    whatsappMessage: "Merhaba, yirmilik dişim için muayene randevusu almak istiyorum.",
+    content: `
+Kısa cevap: Her yirmilik dişin çekilmesi gerekmez. Ağrı, tekrarlayan iltihap, onarılamayan çürük, kist veya komşu dişe zarar varsa çekim önerilir. Gömülü olsa bile sorun yaratmayan dişler düzenli kontrolle takip edilebilir.
+
+## Hangi durumlarda çekim önerilir?
+
+- Dolguyla onarılamayan çürük
+- Apse veya tedavi edilemeyen kök ucu iltihabı
+- Diş çevresinde tekrarlayan diş eti iltihabı (perikoronit)
+- Dişin çevresinde kist
+- Komşu ikinci azı dişinde çürük veya kemik kaybı
+
+## Sorunsuz gömülü diş çekilir mi?
+
+İngiltere'nin sağlık otoritesi NICE, hastalık bulgusu olmayan gömülü yirmilik dişlerin önlem amacıyla rutin çekilmesini önermez; çünkü cerrahinin kendi riskleri vardır ve rutin çekimin yarar sağladığı gösterilmemiştir. Ülkeler ve hekimler arasında yaklaşım farkları olabilir. Karar, dişin konumu ve sizin risklerinize göre verilir.
+
+## Bir kez iltihaplandı, hemen çekilmeli mi?
+
+Aynı rehbere göre, çok şiddetli değilse ilk perikoronit atağı tek başına çekim nedeni sayılmaz. İkinci ve sonraki ataklarda çekim uygun görülür. İlk atakta bölge temizlenir ve bakım önerilir.
+
+> Ağzınızı açmakta zorlanıyor, yutkunurken güçlük çekiyor veya ateşiniz varsa beklemeyin; enfeksiyon yayılıyor olabilir.
+
+## Yirmilik dişler çapraşıklık yapar mı?
+
+Yaygın bir inanıştır, ancak ön dişlerdeki çapraşıklığın tek nedeni olarak gösterilemez. Dişler yaşla birlikte de yer değiştirebilir. Yalnızca çapraşıklığı önlemek için çekim kararı vermeden önce ortodontik değerlendirme daha doğrudur.
+
+## Karar nasıl verilir?
+
+1. Ağız içi muayenede dişin ne kadar sürdüğüne ve diş etine bakılır.
+2. Panoramik röntgenle konumu ve köklerin sinire yakınlığı incelenir.
+3. Kök sinire çok yakın görünüyorsa görüntüleme merkezinde tomografi istenebilir.
+4. Çekim ve takip seçenekleri, riskleriyle birlikte konuşulur.
+
+## Çekim kararı verildiyse
+
+İşlem lokal anestezi altında yapılır. Sonraki günlerde şişlik ve beslenme için [Yirmilik Diş Çekimi Sonrası](/blog/yirmilik-dis-cekimi-sonrasi) yazımızı, cerrahi süreç için [Ağız, Diş ve Çene Cerrahisi](/hizmetler/agiz-dis-cene-cerrahisi) sayfamızı okuyabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Yirmilik dişim ağrımıyor, kontrol gerekir mi?",
+        answer:
+          "Evet. Çürük veya komşu dişteki hasar başlangıçta ağrı yapmayabilir. Düzenli muayene ve gerektiğinde röntgenle takip edilir.",
+      },
+      {
+        question: "Dört yirmilik diş aynı anda çekilir mi?",
+        answer:
+          "Bazı durumlarda mümkündür. Ancak yalnızca çekilmesi gereken dişler plana alınır; seans sayısı dişlerin konumuna ve genel sağlığa göre belirlenir.",
+      },
+    ],
+    sources: [
+      {
+        title: "Guidance on the extraction of wisdom teeth (TA1)",
+        publisher: "NICE",
+        url: "https://www.nice.org.uk/guidance/ta1/chapter/1-guidance",
+      },
+    ],
+  },
+  {
+    slug: "hamilelikte-dis-tedavisi",
+    title: "Hamilelikte Diş Tedavisi Yapılır mı? Röntgen ve Anestezi",
+    excerpt:
+      "Hamilelikte dolgu, kanal tedavisi, diş çekimi, röntgen ve lokal anestezi güvenli mi? Hangi işlemler ertelenir, hangi durumda beklenmemeli?",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Genel Diş Sağlığı",
+    whatsappMessage: "Merhaba, hamileyim ve diş muayenesi için bilgi almak istiyorum.",
+    content: `
+Kısa cevap: Evet, gerekli diş tedavileri hamilelikte yapılabilir. Amerikan Kadın Doğum Uzmanları Birliği (ACOG), koruyucu önlemlerle çekilen diş röntgenini ve lokal anesteziyi hamilelikte güvenli kabul eder; çekim, kanal tedavisi ve dolgunun da herhangi bir dönemde yapılabileceğini belirtir. Estetik işlemler ise genellikle doğum sonrasına bırakılır.
+
+## En uygun dönem hangisi?
+
+Acil olmayan işlemlerde ikinci üç aylık dönem çoğu anne adayı için daha rahattır. İlk aylarda bulantı, son aylarda ise uzun süre sırtüstü yatmak zorlayıcı olabilir. Ağrı veya enfeksiyon varsa uygun ay beklenmez.
+
+## Hangi işlemler yapılabilir, hangileri ertelenir?
+
+- **Yapılabilir:** Muayene, diş taşı temizliği, dolgu, gerekli kanal tedavisi ve çekim
+- **Genellikle ertelenir:** [Diş beyazlatma](/hizmetler/dis-beyazlatma), lamina ve acil olmayan [implant](/hizmetler/implant-tedavisi) gibi planlı işlemler
+
+## Diş röntgeni bebeğe zarar verir mi?
+
+Diş röntgeninde ışın ağız bölgesine yöneltilir ve doz düşüktür. Yine de yalnızca tanı için gerektiğinde çekilir ve koruyucu önlem alınır. Hamile olduğunuzu veya olabileceğinizi işlemden önce mutlaka söyleyin.
+
+## Diş ağrısını doğuma kadar ertelemek doğru mu?
+
+Hayır. Tedavi edilmeyen çürük ve enfeksiyon ilerleyebilir, daha kapsamlı bir işlem gerekebilir.
+
+> Hekiminize danışmadan ağrı kesici veya antibiyotik kullanmayın. Yüzde şişlik ve ateş varsa aynı gün başvurun.
+
+## Hamilelikte diş etleri neden kanar?
+
+Hormonal değişiklikler diş etini plağa karşı daha duyarlı hale getirir; kızarma, şişme ve kanama artabilir. Fırçalamayı bırakmak sorunu büyütür. Yumuşak fırçayla devam edin ve kontrol için randevu alın. Diğer nedenleri [Diş Eti Kanaması Neden Olur?](/blog/dis-eti-kanamasi-neden-olur) yazımızda bulabilirsiniz.
+
+## Bulantı dişlere zarar verir mi?
+
+Sık kusmada mide asidi mineyi yumuşatabilir. Hemen fırçalamak yerine ağzınızı suyla çalkalayın ve fırçalamak için bir süre bekleyin.
+
+## Randevuya gelirken
+
+1. Hamileliğinizin kaçıncı haftasında olduğunuzu söyleyin.
+2. Kullandığınız ilaç ve takviyelerin listesini getirin.
+3. Riskli gebelik veya tansiyon sorunu varsa kadın doğum hekiminizin görüşünü alın.
+4. Uzun süre sırtüstü yatmak rahatsız ederse mola isteyin.
+
+Hamilelik planlıyorsanız kontrolü öncesinde yaptırmak, olası tedavileri daha rahat bir döneme yerleştirir.
+    `.trim(),
+    faqs: [
+      {
+        question: "Hamileyken diş çektirilir mi?",
+        answer:
+          "Gerekliyse evet. Çekim hamileliğin herhangi bir döneminde yapılabilir; acil değilse çoğu zaman ikinci üç aylık dönem tercih edilir.",
+      },
+      {
+        question: "Hamilelikte lokal anestezi yapılır mı?",
+        answer:
+          "ACOG, diş tedavisinde kullanılan lidokain içeren lokal anesteziyi hamilelikte güvenli kabul eder. Doz ve ilaç seçimini hekim yapar.",
+      },
+    ],
+    sources: [
+      {
+        title: "Oral Health Care During Pregnancy and Through the Lifespan",
+        publisher: "American College of Obstetricians and Gynecologists (ACOG)",
+        url: "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan",
+      },
+      {
+        title: "Pregnancy",
+        publisher: "American Dental Association",
+        url: "https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy",
+      },
+    ],
+  },
+  {
+    slug: "sut-disi-curugu-tedavi-edilmeli-mi",
+    title: "Süt Dişi Çürüğü Tedavi Edilmeli mi? İlk Muayene Ne Zaman",
+    excerpt:
+      "Süt dişi nasılsa düşecek diye beklemek doğru mu? Çürüğün etkileri, tedavi seçenekleri ve çocuğun ilk diş hekimi muayenesi için önerilen zaman.",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "Çocuk Diş Sağlığı",
+    serviceSlug: "cocuk-dis-hekimligi",
+    whatsappMessage: "Merhaba, çocuğum için diş muayenesi randevusu almak istiyorum.",
+    content: `
+Kısa cevap: Evet, süt dişindeki çürük değerlendirilmeli ve gerekiyorsa tedavi edilmelidir. Çürük ağrı ve enfeksiyona yol açabilir; erken diş kaybı kalıcı dişlerin yerini daraltabilir. Amerikan Çocuk Diş Hekimliği Akademisi (AAPD), ilk muayeneyi ilk diş çıktıktan sonraki altı ay içinde, en geç bir yaşında önerir.
+
+## Nasılsa düşecek, neden tedavi edilsin?
+
+- Arka süt dişlerinin bir kısmı 10–12 yaşına kadar ağızda kalır.
+- Ağrı, çocuğun yemesini ve uykusunu bozabilir.
+- Enfeksiyon, alttan gelen kalıcı dişi etkileyebilir.
+- Süt dişleri kalıcı dişlere yer tutar; erken kayıpta dişler bu boşluğa kayabilir.
+
+## Çürüğü nasıl fark edersiniz?
+
+- Diş eti kenarında mat beyaz çizgi veya leke
+- Kahverengi ya da siyah nokta
+- Soğuk veya tatlıda şikâyet
+- Yemeği tek tarafta çiğneme
+
+Küçük çocuklar ağrının yerini anlatamayabilir; diş çıkarma huzursuzluğuyla karışabilir. Bu yüzden düzenli muayene önemlidir.
+
+## Tedavi seçenekleri nelerdir?
+
+- **Başlangıç lekesi:** Florür uygulaması, beslenme ve fırçalama düzeni
+- **Küçük ve orta çürük:** Dolgu
+- **Derin çürük:** Süt dişine uygun kanal tedavisi
+- **Kurtarılamayan diş:** Çekim ve gerekiyorsa yer tutucu
+
+> Yanakta şişlik, ateş veya diş etinde iltihaplı kabarcık varsa beklemeden diş hekimine başvurun.
+
+## Evde ne yapılabilir?
+
+1. İlk dişle birlikte günde iki kez fırçalamaya başlayın.
+2. Üç yaşına kadar pirinç tanesi, 3–6 yaş arasında bezelye tanesi kadar florürlü macun kullanın.
+3. Süt veya meyve suyu dolu biberonla uyutmayın.
+4. Şekerli atıştırmaları gün içine yaymayın.
+5. Fırçalamayı küçük yaşlarda siz tamamlayın.
+
+Daha fazlası için [Çocuklarda Diş Çürüğü Nasıl Önlenir?](/blog/cocuklarda-dis-curugu-nasil-onlenir) yazımıza bakabilirsiniz.
+
+## Çocuğu ilk muayeneye nasıl hazırlamalı?
+
+Ağrı başlamadan yapılan kısa bir tanışma ziyareti çoğu çocuk için daha kolaydır. "Hiç acımayacak" veya "iğne yok" gibi sözler vermeyin; bu kelimeler korkuyu akla getirebilir. "Dişlerini sayacaklar" demek yeterlidir. Diş hekimini ceza olarak kullanmayın.
+
+Muayene ve koruyucu uygulamalar için [Çocuk Diş Hekimliği](/hizmetler/cocuk-dis-hekimligi) sayfamızı inceleyebilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "Süt dişine dolgu yapılır mı?",
+        answer:
+          "Evet. Dişin düşme zamanına, çürüğün derinliğine ve çocuğun uyumuna göre dolgu önerilebilir.",
+      },
+      {
+        question: "Süt dişi erken çekilirse ne olur?",
+        answer:
+          "Komşu dişler boşluğa kayarak kalıcı dişin yerini daraltabilir. Gerekirse yer tutucu yapılır.",
+      },
+    ],
+    sources: [
+      {
+        title: "Parents' Frequently Asked Questions",
+        publisher: "American Academy of Pediatric Dentistry (AAPD)",
+        url: "https://www.aapd.org/resources/parent/faq/",
+      },
+    ],
+  },
+  {
+    slug: "implant-cevresi-iltihabi",
+    title: "İmplant Çevresi İltihabı: Belirtileri, Nedenleri ve Tedavisi",
+    excerpt:
+      "İmplant çevresinde kanama, şişlik veya kötü tat neyin işareti? Mukozit ile peri-implantitis farkı, risk etkenleri ve implantı korumanın yolları.",
+    date: "2026-12-22",
+    readTime: "4 dk",
+    category: "İmplant",
+    serviceSlug: "implant-tedavisi",
+    whatsappMessage: "Merhaba, implantımın çevresinde şikâyetim var. Kontrol randevusu almak istiyorum.",
+    content: `
+Kısa cevap: İmplant çürümez, ancak çevresindeki diş eti ve kemik iltihaplanabilir. Yalnızca diş etini tutan ilk aşamaya peri-implant mukozit denir ve genellikle cerrahi gerekmeden tedavi edilebilir. Kemik kaybı başladığında durum peri-implantitis adını alır ve tedavisi zorlaşır. Kanama ilk uyarıdır, beklenmemelidir.
+
+## Belirtileri nelerdir?
+
+- Fırçalarken veya ara yüz temizliğinde kanama
+- Diş etinde kızarıklık ve şişlik
+- Kötü tat, kötü koku veya iltihap akıntısı
+- Diş etinin çekilmesi, implant yüzeyinin görünmesi
+- İmplantta veya üzerindeki dişte sallanma
+
+Ağrı çoğu zaman geç ortaya çıkar. Sallanma her zaman implantın kaybedildiği anlamına gelmez; üstteki vida gevşemiş de olabilir. Her iki durumda da kontrol gerekir.
+
+## Neden olur?
+
+Temel neden, implant yüzeyinde biriken bakteri plağıdır. Şu etkenler riski artırabilir:
+
+- Yetersiz ağız bakımı ve aksatılan kontroller
+- Geçirilmiş veya aktif diş eti hastalığı
+- Sigara
+- Kontrolsüz diyabet
+
+Diyabet ve sigaranın etkisini [Şeker Hastaları İmplant Yaptırabilir mi?](/blog/seker-hastasi-implant-yaptirabilir-mi) yazımızda ele aldık.
+
+## Tedavi nasıl yapılır?
+
+- **Mukozit:** İmplant çevresi profesyonel olarak temizlenir, ev bakımı düzenlenir ve iyileşme takip edilir.
+- **Peri-implantitis:** Temizliğe ek olarak çoğu zaman cerrahi gerekir. Sonuç kemik kaybının miktarına bağlıdır ve her implant korunamayabilir.
+
+> İmplant çevresinde iltihap akıntısı, artan şişlik veya sallanma varsa kontrol randevunuzu beklemeden kliniğinizi arayın.
+
+## İmplantı korumak için ne yapmalı?
+
+1. Diş eti kenarını günde iki kez yumuşak fırçayla temizleyin.
+2. Size uygun boyda ara yüz fırçasını her gün kullanın.
+3. Sigara kullanıyorsanız bırakmak için destek alın.
+4. Şikâyetiniz olmasa da kontrollere gelin. Avrupa Periodontoloji Federasyonu yılda en az iki kez profesyonel temizlik önerir.
+
+## İmplantım başka klinikte yapıldı, kontrol ettirebilir miyim?
+
+Evet. Varsa implant pasaportunuzu, markasını gösteren belgeyi ve eski röntgenlerinizi getirin. Marka bilgisi, uygun parçanın bulunması için önemlidir.
+
+Yeni implant yaptırdıysanız ilk dönem için [İmplant Sonrası Bakım](/blog/implant-sonrasi-bakim) yazımıza, tedavinin geneli için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilirsiniz.
+    `.trim(),
+    faqs: [
+      {
+        question: "İltihaplanan implant çıkarılır mı?",
+        answer:
+          "Her zaman değil. Erken aşamada tedaviyle korunabilir. İleri kemik kaybı veya implantın kendisinde sallanma varsa çıkarılması gerekebilir.",
+      },
+      {
+        question: "İmplant çevresi kanıyorsa fırçalamayı bırakmalı mıyım?",
+        answer:
+          "Hayır. Plak birikimi iltihabı artırır. Yumuşak fırçayla nazikçe devam edin ve kontrol için randevu alın.",
+      },
+    ],
+    sources: [
+      {
+        title: "Peri-implant diseases",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/peri-implant-diseases/",
+      },
+      {
+        title: "Peri-implantitis",
+        publisher: "PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/29926957/",
       },
     ],
   },

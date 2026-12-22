@@ -34,7 +34,7 @@ export const INSTAGRAM_REELS: InstagramReel[] = [
   {
     code: "Dety2OXqxOY",
     topic: "20 yaş dişlerinin hepsi çekilmeli mi?",
-    blogSlugs: ["yirmilik-dis-cekimi-sonrasi"],
+    blogSlugs: ["yirmilik-dis-cekimi-sonrasi", "yirmilik-dis-cekilmeli-mi"],
     serviceSlugs: ["agiz-dis-cene-cerrahisi"],
   },
   {
@@ -46,7 +46,7 @@ export const INSTAGRAM_REELS: InstagramReel[] = [
   {
     code: "DebvQq6K8BZ",
     topic: "Kanal tedavili diş tekrar ağrır mı?",
-    blogSlugs: ["kanal-tedavisi-sonrasi-agri-normal-mi", "kanal-tedavisi-nedir", "dis-agrisi-nasil-gecer"],
+    blogSlugs: ["kanal-tedavisi-sonrasi-agri-normal-mi", "kanal-tedavisi-nedir", "dis-agrisi-nasil-gecer", "kanal-tedavisi-mi-dis-cekimi-mi"],
     serviceSlugs: ["kanal-tedavisi"],
   },
   {

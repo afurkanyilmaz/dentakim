@@ -74,6 +74,7 @@ export default async function BlogPostPage({ params }: Props) {
           dateModified: post.updatedAt,
           author,
           image: cover.src,
+          sources: post.sources,
         })}
       />
       {post.faqs?.length ? <JsonLd data={getFAQPageSchema(post.faqs)} /> : null}
@@ -164,6 +165,29 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="mt-5">
               <InstagramEmbeds reels={reels} bleed={false} />
             </div>
+          </section>
+        ) : null}
+
+        {post.sources?.length ? (
+          <section aria-labelledby="yazi-kaynaklar" className="mt-10 border-t border-brand-line pt-6">
+            <h2 id="yazi-kaynaklar" className="font-heading text-[18px] font-bold text-brand-dark">
+              Kaynaklar
+            </h2>
+            <ul className="mt-3 flex flex-col gap-2 text-[14.5px] leading-[1.6] text-brand-mid">
+              {post.sources.map((s) => (
+                <li key={s.url}>
+                  {s.publisher}:{" "}
+                  <a
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-brand-link underline underline-offset-4 hover:text-brand-dark"
+                  >
+                    {s.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </section>
         ) : null}
 

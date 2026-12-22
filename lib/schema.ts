@@ -293,6 +293,8 @@ export function getBlogPostingSchema(input: {
   author?: Doctor;
   /** Yazıya ait görsel yolu; yoksa klinik fotoğrafı kullanılır. */
   image?: string;
+  /** Yazıda yararlanılan dış kaynaklar. */
+  sources?: { title: string; publisher: string; url: string }[];
 }) {
   return {
     "@context": "https://schema.org",
@@ -305,6 +307,16 @@ export function getBlogPostingSchema(input: {
     url: input.url,
     inLanguage: "tr-TR",
     image: `${BUSINESS.website}${input.image ?? "/images/klinik/resepsiyon.jpg"}`,
+    ...(input.sources?.length
+      ? {
+          citation: input.sources.map((s) => ({
+            "@type": "CreativeWork",
+            name: s.title,
+            url: s.url,
+            publisher: { "@type": "Organization", name: s.publisher },
+          })),
+        }
+      : {}),
     author: input.author
       ? {
           "@type": "Person",
