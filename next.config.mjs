@@ -20,7 +20,13 @@ const nextConfig = {
   },
   async redirects() {
     return [
-
+      // www sürümü ayrı bir kopya olarak açılıyordu; kök alan adına yönlendirilir.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.dentakim.com" }],
+        destination: "https://dentakim.com/:path*",
+        permanent: true,
+      },
       // Yazım hatası düzeltilen bölge slug'ları.
       // Eski adresler indekste olabileceği için kalıcı yönlendirme veriliyor.
       {

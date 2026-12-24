@@ -12,6 +12,8 @@ export type MetaProps = {
    * zaten kimliği taşıyorsa 65 karakter sınırında kalmak için kullanılır.
    */
   omitSuffix?: boolean;
+  /** Blog yazıları için: og:type "article" ve yayın/güncelleme tarihleri. */
+  article?: { publishedTime: string; modifiedTime?: string; section?: string };
 };
 
 /**
@@ -50,7 +52,7 @@ function fitDescription(text: string) {
   return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,.;:—-]+$/, "")}…`;
 }
 
-export function generateMeta({ title, description: rawDescription, slug, image, omitSuffix }: MetaProps): Metadata {
+export function generateMeta({ title, description: rawDescription, slug, image, omitSuffix, article }: MetaProps): Metadata {
   const fullTitle = fitTitle(title, omitSuffix);
   const description = fitDescription(rawDescription);
   const path = slug ? `/${slug}` : "/";
@@ -60,7 +62,10 @@ export function generateMeta({ title, description: rawDescription, slug, image, 
     title: { absolute: fullTitle },
     description,
     metadataBase: new URL(BUSINESS.website),
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      types: { "application/rss+xml": `${BUSINESS.website}/feed.xml` },
+    },
     openGraph: {
       title: fullTitle,
       description,
@@ -68,7 +73,7 @@ export function generateMeta({ title, description: rawDescription, slug, image, 
       siteName: BUSINESS.displayName,
       images: [{ url: image || "/og/default.jpg", width: 1200, height: 630 }],
       locale: "tr_TR",
-      type: "website",
+      ...(article ? { type: "article" as const, ...article } : { type: "website" as const }),
     },
     robots: { index: true, follow: true },
   };

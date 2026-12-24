@@ -117,7 +117,7 @@ module.exports = {
   generateRobotsTxt: true,
   changefreq: "weekly",
   // Uygulama simgeleri ve llms.txt HTML sayfası değildir; site haritasında yer almaz.
-  exclude: ["/api/*", "/icon.png", "/apple-icon.png", "/llms.txt"],
+  exclude: ["/api/*", "/icon.png", "/apple-icon.png", "/llms.txt", "/llms-full.txt", "/feed.xml"],
   // Derleme zamanı her sayfaya aynı tarihi yazıyordu; Google bu durumda
   // lastmod'u yok sayar. Yalnızca bilinen tarihler kullanılır.
   autoLastmod: false,
