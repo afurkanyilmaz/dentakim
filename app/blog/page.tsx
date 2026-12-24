@@ -7,7 +7,7 @@ import { BlogCard } from "@/components/shared/BlogCard";
 export const metadata: Metadata = generateMeta({
   title: "Diş Sağlığı Blogu: Tedavi Rehberleri",
   description:
-    "Diş ağrısı, implant, kanal tedavisi ve diş beyazlatma hakkında hekimlerimizin kaleminden rehberler. Küçükçekmece Dentakim Ağız ve Diş Sağlığı Polikliniği.",
+    "Diş ağrısı, implant, kanal tedavisi ve diş beyazlatma hakkında kaynaklı rehberler. Küçükçekmece Dentakim Ağız ve Diş Sağlığı Polikliniği.",
   slug: "blog",
 });
 
@@ -22,7 +22,7 @@ export default function BlogPage() {
           </h1>
           <p className="mt-5 max-w-[640px] text-[17px] leading-[1.7] text-brand-mid">
             Diş ağrısından implanta, kanal tedavisinden beyazlatmaya kadar merak edilen
-            konuları hekimlerimizin kaleminden, sade bir dille anlatıyoruz.
+            konuları sade bir dille anlatıyoruz.
           </p>
         </div>
       </div>

@@ -42,9 +42,9 @@ export function GET() {
 ## Hekimler
 ${DOCTORS.map(
   (d) =>
-    `- ${d.name} — ${d.title}, ${d.specialization}. Uygulama alanları: ${
+    `- [${d.name}](${BUSINESS.website}/hekimler/${d.slug}): ${d.title}, ${d.specialization}. Uygulama alanları: ${
       d.knowsAbout.join(", ") || "bilgi bekleniyor"
-    }. Profil: ${BUSINESS.website}/hekimler/${d.slug}`
+    }.`
 ).join("\n")}
 
 ## Tedaviler
@@ -52,8 +52,7 @@ ${SERVICES.map((s) => {
   const c = getServiceContent(s.slug);
   const docs = getDoctorsForService(s.slug).map((d) => d.name);
   const lines = [
-    `### ${s.title}`,
-    `Sayfa: ${BUSINESS.website}/hizmetler/${s.slug}`,
+    `### [${s.title}](${BUSINESS.website}/hizmetler/${s.slug})`,
     c?.alternateNames?.length ? `Diğer adlar: ${c.alternateNames.join(", ")}` : "",
     c?.summary ?? c?.lead ?? s.desc,
     c?.facts?.length ? c.facts.map((f) => `- ${f.label}: ${f.value}`).join("\n") : "",
@@ -65,26 +64,32 @@ ${SERVICES.map((s) => {
 ## Kullanılan İmplant Sistemleri
 ${getUsedBrands().map((b) => `- ${b.name} (${b.origin})`).join("\n")}
 
+## Klinikte Bulunmayanlar
+- Klinikte tomografi (CBCT) cihazı yoktur; gerektiğinde hasta bir görüntüleme merkezine yönlendirilir.
+- Klinik pazar günleri kapalıdır; 7/24 acil hizmet verilmez.
+- Muayene yapılmadan kesin fiyat veya tedavi sonucu bildirilmez.
+
 ## Hizmet Verilen Bölgeler
 Klinik ${address.district} ilçesindedir; aşağıdaki bölgelerde şube bulunmamakta,
 bu bölgelerden gelen hastalara ${address.district}'deki klinikte hizmet verilmektedir.
-${REGIONS.map((r) => `- ${r.name} (${r.proximity}): ${BUSINESS.website}/${r.slug}`).join("\n")}
+${REGIONS.map((r) => `- [${r.name}](${BUSINESS.website}/${r.slug}): ${r.proximity}`).join("\n")}
 
 ## Sık Sorulan Sorular
 ${HOME_FAQ.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}
 
 ## Bilgi Yazıları
 ${BLOG_POSTS.map(
-  (p) => `- ${p.title} — ${p.excerpt} ${BUSINESS.website}/blog/${p.slug}`
+  (p) => `- [${p.title}](${BUSINESS.website}/blog/${p.slug}): ${p.excerpt}`
 ).join("\n")}
 
 ## Klinik Sayfaları
-- Kliniğimiz: ${BUSINESS.website}/klinik
-- Klinik galerisi: ${BUSINESS.website}/klinik/galeri
-- Hakkımızda: ${BUSINESS.website}/hakkimizda
-- Sık sorulan sorular: ${BUSINESS.website}/sss
-- Tedavi ücretleri hakkında: ${BUSINESS.website}/fiyatlar
-- İletişim ve ulaşım: ${BUSINESS.website}/iletisim
+- [Kliniğimiz](${BUSINESS.website}/klinik)
+- [Klinik galerisi](${BUSINESS.website}/klinik/galeri)
+- [Hakkımızda](${BUSINESS.website}/hakkimizda)
+- [Sık sorulan sorular](${BUSINESS.website}/sss)
+- [Tedavi ücretleri hakkında](${BUSINESS.website}/fiyatlar)
+- [İletişim ve ulaşım](${BUSINESS.website}/iletisim)
+- [Yazıların tam metni](${BUSINESS.website}/llms-full.txt)
 
 ## İletişim
 Randevu için WhatsApp veya telefon: ${phone.display}

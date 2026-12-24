@@ -37,6 +37,11 @@ export function generateMetadata({ params }: Props): Metadata {
     description: post.excerpt,
     slug: `blog/${post.slug}`,
     image: getPostImage(post).src,
+    article: {
+      publishedTime: post.date,
+      modifiedTime: post.updatedAt ?? post.date,
+      section: post.category,
+    },
   });
 }
 
@@ -114,7 +119,7 @@ export default async function BlogPostPage({ params }: Props) {
                 {author.name}
               </Link>
             ) : (
-              <span className="font-semibold text-brand-dark">Dentakim Hekim Kadrosu</span>
+              <span className="font-semibold text-brand-dark">{BUSINESS.displayName}</span>
             )}
             <span className="size-1 rounded-full bg-brand-line-strong" aria-hidden />
             <time dateTime={post.date}>
@@ -124,6 +129,21 @@ export default async function BlogPostPage({ params }: Props) {
                 year: "numeric",
               })}
             </time>
+            {post.updatedAt && post.updatedAt !== post.date ? (
+              <>
+                <span className="size-1 rounded-full bg-brand-line-strong" aria-hidden />
+                <span>
+                  Güncellendi:{" "}
+                  <time dateTime={post.updatedAt}>
+                    {new Date(post.updatedAt).toLocaleDateString("tr-TR", {
+                      day: "numeric",
+                      month: "long",
+                      year: "numeric",
+                    })}
+                  </time>
+                </span>
+              </>
+            ) : null}
             <span className="size-1 rounded-full bg-brand-line-strong" aria-hidden />
             <span>{post.readTime} okuma</span>
           </div>

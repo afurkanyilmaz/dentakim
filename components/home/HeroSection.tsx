@@ -37,8 +37,11 @@ export function HeroSection() {
         src="/images/klinik/resepsiyon.jpg"
         alt=""
         fill
-        sizes="100vw"
-        priority
+        // Bulanık arka plan: düşük çözünürlük yeterli; öndeki LCP görseliyle yarışmasın
+        sizes="50vw"
+        quality={40}
+        loading="eager"
+        fetchPriority="low"
         className="-z-20 scale-105 object-cover opacity-70 blur-[3px]"
       />
       <div

@@ -20,13 +20,13 @@ export function GoogleRatingBadge({ className }: { className?: string }) {
       href={BUSINESS.google.profileUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Google'da ${score} puan, ${count} yorum — yorumları Google'da okuyun`}
       className={cn(
         "group inline-flex items-center gap-3 rounded-full border border-fg/15 bg-fg/[0.04] py-2 pl-3 pr-4 transition-colors hover:border-brand-accent",
         className
       )}
     >
       <GoogleG className="size-5 shrink-0" />
+      <span className="sr-only">Google puanı </span>
       <span className="font-heading text-[16px] font-extrabold leading-none text-brand-light">{score}</span>
       <span className="flex gap-0.5" aria-hidden>
         {Array.from({ length: 5 }, (_, i) => (

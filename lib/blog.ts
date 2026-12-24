@@ -40,9 +40,10 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Küçükçekmece’de diş tedavisi maliyetlerini anlamak için nelere dikkat etmelisiniz? Dentakim’de ön görüşme ve net planlama ile bütçenizi netleştirin.",
     date: "2026-04-12",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     content: `
-Küçükçekmece’de diş tedavisi fiyatları; yapılacak işlemin kapsamı, kullanılan malzeme (örneğin implant sistemi veya aparey tipi), anestezi ihtiyacı ve süre üzerinden belirlenir. Amacımız hastalarımıza süreci saklamadan, ihtiyaçlarına göre sade bir plan sunmak ve her adımı yazılı olarak aktarmaktır.
+Kısa cevap: Diş tedavisi fiyatını yapılacak işlem, kullanılan malzeme, kaç diş veya implant gerektiği ve ek işlem ihtiyacı belirler. Bu yüzden telefonda veya internette verilen tek bir rakam yanıltıcı olabilir. Size özel tutar, muayeneden sonra yazılı tedavi planıyla netleşir.
 
 ## Nelere Göre Değişir?
 
@@ -62,7 +63,7 @@ Sultan Murat Caddesi’ne yakın konumumuz sayesinde yol zamanını azaltarak ra
 
 ## Sonuç
 
-Küçükçekmece diş fiyatları konusunda en doğru bilgi, size özel muayene sonrası oluşan plandır. Telefon veya WhatsApp üzerinden “ön görüşme” talep ederek süreci risksiz şekilde başlatabilirsiniz.
+Küçükçekmece diş fiyatları konusunda en doğru bilgi, size özel muayene sonrası oluşan plandır. Telefon veya WhatsApp üzerinden “ön görüşme” talep ederek süreci başlatabilirsiniz.
     `.trim(),
   },
   {
@@ -71,9 +72,10 @@ Küçükçekmece diş fiyatları konusunda en doğru bilgi, size özel muayene s
     excerpt:
       "Kanal tedavisi sonrası hassasiyet, ısırırken ağrı ve şişlik: normal iyileşme ile uyarı işaretlerini ayırt edin. Küçükçekmece Dentakim rehberi.",
     date: "2026-05-01",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     content: `
-Kanal tedavisi sonrası “biraz ağrı olur mu?” sorusu çok yaygındır. Kısa süreli hassasiyet genellikle normal iyileşme sürecinin parçasıdır; ancak bazı belirtiler kontrol gerektirebilir. Bu yazıda, Küçükçekmece’de Dentakim’e başvuran hastalarda en sık gördüğümüz şikayetleri ve ne zaman randevu almanız gerektiğini özetliyoruz.
+Kısa cevap: Evet, kanal tedavisinden sonra birkaç gün süren hafif ağrı ve ısırırken hassasiyet genellikle normaldir. Ağrı günler geçtikçe azalmalıdır. Artıyorsa, zonkluyorsa veya şişlik ve ateş eşlik ediyorsa beklemeden kliniğinizi arayın.
 
 ## İlk 24–72 Saat: Hafif Hassasiyet Normaldir
 
@@ -102,6 +104,18 @@ Küçükçekmece Sultan Murat Caddesi’ndeki kliniğimizde, kanal tedavisi sonr
 
 Kanal tedavisi sonrası kısa süreli hassasiyet çoğu zaman normaldir; ancak artan ağrı, şişlik veya ısırma ile keskin ağrı gibi belirtilerde kontrol önemlidir. Randevu için telefon veya WhatsApp üzerinden hızlıca ulaşabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Root Canal",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/21759-root-canal",
+      },
+      {
+        title: "Root canal treatment",
+        publisher: "NHS 111 Wales",
+        url: "https://111.wales.nhs.uk/Rootcanaltreatment/",
+      },
+    ],
   },
   {
     slug: "zirkonyum-kaplama-kac-gun-surer",
@@ -109,8 +123,11 @@ Kanal tedavisi sonrası kısa süreli hassasiyet çoğu zaman normaldir; ancak a
     excerpt:
       "Zirkonyum kaplama kaç seans sürer, ölçü ve prova aşamaları nasıl ilerler? Küçükçekmece Dentakim’de planlı protez süreci.",
     date: "2026-04-22",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     content: `
+Kısa cevap: Zirkonyum kaplama çoğu vakada 1–2 haftada tamamlanır ve birkaç randevu gerektirir: muayene, dişlerin hazırlanması ve ölçü, prova, yapıştırma. Diş eti tedavisi, kanal tedavisi veya eski kaplamaların sökülmesi gerekiyorsa süre uzar.
+
 Zirkonyum kaplama; estetik, dayanıklılık ve doğal ışık geçirgenliği nedeniyle sık tercih edilir. “Kaç günde biter?” sorusunun yanıtı; yapılacak diş sayısı, mevcut kronların sökülmesi, dişeti sağlığı ve laboratuvar süresine göre değişir. Bu yazıda süreci pratik bir şekilde anlatıyoruz.
 
 ## 1) Muayene ve Planlama
@@ -137,6 +154,13 @@ Zirkonyumların prova seansında kenar uyumu, renk, kontur ve temaslar kontrol e
 
 Küçükçekmece’de Dentakim’de hedefimiz, randevuların sayısını azaltacak şekilde süreci planlamak ve kontrol seanslarını netleştirmektir. Muayene ön görüşme ile size özel yol haritası oluşturabiliriz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Crowns",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns",
+      },
+    ],
   },
   {
     slug: "cocuklarda-dis-curugu-nasil-onlenir",
@@ -144,9 +168,10 @@ Küçükçekmece’de Dentakim’de hedefimiz, randevuların sayısını azaltac
     excerpt:
       "Biberon çürüğü, ara öğün şekeri ve fırçalama rutini: çocuklarda çürüğü önlemek için günlük pratikler. Küçükçekmece Dentakim.",
     date: "2026-04-05",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     content: `
-Çocuklarda diş çürüğü, sadece “şeker yedi” ile açıklanamaz; beslenme sıklığı, gece rutini, florid kullanımı ve fırçalama alışkanlığı birlikte belirleyicidir. Küçükçekmece’de Dentakim’e gelen aileler için pratik bir kontrol listesi hazırladık.
+Kısa cevap: Çocuklarda çürüğü önlemenin temeli, günde iki kez florürlü macunla ebeveyn gözetiminde fırçalamak, şekerli atıştırmaları azaltmak ve gece biberonla süt veya meyve suyu vermemektir. İlk diş muayenesi en geç bir yaşında yapılmalıdır.
 
 ## 1) Gece Şekerli Sıvıları Bırakın
 
@@ -178,6 +203,13 @@ Erken muayene, minimal müdahale demektir. Ağrı oluşmadan önce tespit edilen
 
 Dentakim’de çocuk dostu iletişimle, hem çocuğun kliniği güvenli bir alan olarak görmesini hem de ebeveynin net bir bakım planı almasını hedefliyoruz.
     `.trim(),
+    sources: [
+      {
+        title: "Parents' Frequently Asked Questions",
+        publisher: "American Academy of Pediatric Dentistry (AAPD)",
+        url: "https://www.aapd.org/resources/parent/faq/",
+      },
+    ],
   },
   {
     slug: "seffaf-plak-mi-tel-mi",
@@ -185,8 +217,11 @@ Dentakim’de çocuk dostu iletişimle, hem çocuğun kliniği güvenli bir alan
     excerpt:
       "Şeffaf plak (aligner) ve braket karşılaştırması: uygun vaka, süre, hijyen ve yaşam tarzı. Küçükçekmece Dentakim rehberi.",
     date: "2026-03-10",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     content: `
+Kısa cevap: Hafif ve orta düzensizliklerde, plağı düzenli takabilecek kişiler için şeffaf plak uygun olabilir. Karmaşık diş hareketlerinde tel daha öngörülebilir olabilir ve hastanın takmayı hatırlamasını gerektirmez. Seçim ortodontik muayeneden sonra yapılır.
+
 Ortodontide iki popüler seçenek vardır: braket (tel) sistemleri ve şeffaf plaklar. Hangisinin “daha iyi” olduğu değil, hangisinin sizin vakanıza ve yaşam tarzınıza daha uygun olduğu önemlidir.
 
 ## Şeffaf Plak Avantajları
@@ -211,6 +246,18 @@ Kapanış bozukluğu, dişlerin rotasyonu, yer darlığı ve çene ilişkisi kar
 
 Küçükçekmece Dentakim’de muayenede fotoğraf ve ölçü analizi ile iki yöntemin artı-eksi yönlerini net şekilde anlatır, size uygun planı birlikte belirleriz.
     `.trim(),
+    sources: [
+      {
+        title: "Braces vs. Clear Aligners",
+        publisher: "American Association of Orthodontists",
+        url: "https://aaoinfo.org/whats-trending/braces-vs-clear-aligners/",
+      },
+      {
+        title: "Clear Aligners",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/clear-aligners",
+      },
+    ],
   },
   {
     slug: "implant-sonrasi-bakim",
@@ -218,9 +265,10 @@ Küçükçekmece Dentakim’de muayenede fotoğraf ve ölçü analizi ile iki y�
     excerpt:
       "İmplant sonrası şişlik, hijyen, sigara, beslenme ve kontrol randevuları: uzun ömürlü implant için bakım rehberi. Dentakim Küçükçekmece.",
     date: "2026-02-25",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     content: `
-İmplant tedavisinin başarısı sadece cerrahi günle sınırlı değildir; iyileşme döneminde bakım ve kontrol randevuları kritik rol oynar. Bu yazıda en sık sorulan konuları kısa ve uygulanabilir şekilde derledik.
+Kısa cevap: İmplanttan sonra ilk gün yumuşak ve ılık gıdalar tüketin, bölgeyi zorlamayın, sigara içmeyin ve verilen ilaçları hekiminizin önerdiği gibi kullanın. Uzun vadede implantı koruyan şey günlük ara yüz temizliği ve düzenli kontrollerdir.
 
 ## 1) İlk 24 Saat Sert Gıda ve Sıcak İçecekten Kaçının
 
@@ -264,6 +312,18 @@ Bruksizm, implant üst yapılarına aşırı yük bindirebilir. Gece plağı ön
 
 Küçükçekmece Dentakim’de implant sürecini adım adım planlar, bakım protokolünü yazılı olarak paylaşırız.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Implants",
+        publisher: "Leeds Teaching Hospitals NHS Trust",
+        url: "https://www.leedsth.nhs.uk/patients/resources/dental-implants/",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+    ],
   },
   {
     slug: "implant-ne-kadar-surer",
@@ -271,9 +331,10 @@ Küçükçekmece Dentakim’de implant sürecini adım adım planlar, bakım pro
     excerpt:
       "Osseointegrasyon, geçici protez ve kalıcı restorasyon: implant tedavisinde süre tablosu ve kontrol randevuları.",
     date: "2026-03-28",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     content: `
-İmplant tedavisinin toplam süresi; çene kemiği hacmi, sindirim (osseointegrasyon) süresi, üst yapı (abutment-kron) planı ve varsa ek cerrahiler (sinüs lift, greft) gibi faktörlere bağlıdır. Bu yazıda tipik bir zaman çizelgesini ve her aşamada ne beklemeniz gerektiğini özetliyoruz.
+Kısa cevap: İmplantın yerleştirilmesi kısa bir işlemdir; asıl süreyi kemikle kaynaşma belirler ve bu genellikle 2–6 ay sürer. Kalıcı diş bundan sonra yapılır. Kemik grefti veya sinüs lifting gerekiyorsa toplam süre uzar.
 
 ## Planlama ve İyileşme
 
@@ -291,6 +352,18 @@ Sigara kullanımı, kontrolsüz diyabet veya yetersiz ağız hijyeni iyileşmeyi
 
 Küçükçekmece’de implant sürecini adım adım yazılı planla paylaşıyor, her kontrolde dişeti ve kapanışı değerlendiriyoruz. Sorularınız için randevu veya WhatsApp hattımızdan hızlıca ulaşabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+    ],
   },
   {
     slug: "dis-beyazlatma-evde-mi-klinik-mi",
@@ -298,8 +371,11 @@ Küçükçekmece’de implant sürecini adım adım yazılı planla paylaşıyor
     excerpt:
       "Ofis tipi beyazlatma ve ev hekim kontrolünde tray sistemlerinin farkları, hassasiyet yönetimi ve kalıcılık.",
     date: "2026-02-15",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     content: `
+Kısa cevap: Hızlı sonuç isteyenler için klinikte, kademeli açılma isteyenler için hekimin hazırladığı kişiye özel plakla evde beyazlatma uygun olabilir. İki yöntemde de önce muayene gerekir. Marketten veya internetten alınan setler plağı uymadığında diş etini tahriş edebilir.
+
 Diş beyazlatmada iki ana yaklaşım vardır: klinikte hekim kontrolünde ofis tipi uygulama ve evde tray ile ev tipi protokol. Hangisinin sizin için uygun olduğu; diş minesinin kalınlığı, hassasiyet, mevcut dolgular ve estetik beklentiye göre belirlenir.
 
 ## Ofis Tipi Beyazlatma
@@ -318,6 +394,18 @@ Doğal diş yapısı, mine renkleri ve translüsen davranış farkları nedeniyl
 
 Küçükçekmece Dentakim’de önce kontrol yapıyor, çatlak/abrazyon ve dolgu sınırlarını değerlendiriyoruz. Ardından size özel kombine veya tekli protokoller öneriyoruz.
     `.trim(),
+    sources: [
+      {
+        title: "Teeth whitening",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+      },
+      {
+        title: "Whitening",
+        publisher: "American Dental Association",
+        url: "https://www.ada.org/resources/ada-library/oral-health-topics/whitening",
+      },
+    ],
   },
 
   // ─────────────────────────────────────────────────────────────
@@ -330,13 +418,14 @@ Küçükçekmece Dentakim’de önce kontrol yapıyor, çatlak/abrazyon ve dolgu
     excerpt:
       "Diş ağrısını geçici olarak azaltan yöntemler, kesinlikle yapılmaması gerekenler ve hangi ağrının acil müdahale istediği. Küçükçekmece Dentakim rehberi.",
     date: "2026-08-04",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "Acil Diş Tedavisi",
     serviceSlug: "kanal-tedavisi",
     whatsappMessage:
       "Merhaba, diş ağrım var. En kısa sürede randevu alabilir miyim?",
     content: `
-Diş ağrısı çoğu zaman gece, yani hekime ulaşmanın en zor olduğu saatte şiddetlenir. Bunun nedeni yatar pozisyonda baş bölgesine kan akışının artması ve iltihaplı dokudaki basıncın yükselmesidir. Bu yazıda ağrıyı geçici olarak nasıl kontrol altına alabileceğinizi, nelerden kesinlikle uzak durmanız gerektiğini ve hangi belirtilerde beklemeden kliniğe ulaşmanız gerektiğini anlatıyoruz.
+Kısa cevap: Diş ağrısını geçici olarak hafifletmek için yanağa dışarıdan soğuk uygulayabilir, ağzınızı ılık tuzlu suyla çalkalayabilir ve size uygun bir ağrı kesiciyi prospektüsüne göre kullanabilirsiniz. Bunlar nedeni tedavi etmez; ağrı iki günden uzun sürüyorsa diş hekimine gidin. Şişlik, ateş veya yutma güçlüğü varsa hiç beklemeyin.
 
 ## Diş ağrısının en sık nedenleri
 
@@ -390,6 +479,18 @@ Kliniğimiz Fevzi Çakmak Mahallesi Sultan Murat Caddesi üzerindedir; Halkalı,
 
 Ağrınız varsa beklemeyin: WhatsApp'tan yazarak veya doğrudan arayarak durumu anlatın, aynı gün için uygun saat bakalım.
     `.trim(),
+    sources: [
+      {
+        title: "Toothache",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/symptoms/toothache/",
+      },
+      {
+        title: "Dental abscess",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/conditions/dental-abscess/",
+      },
+    ],
     faqs: [
       {
         question: "Diş ağrısı kendiliğinden geçer mi?",
@@ -419,12 +520,13 @@ Ağrınız varsa beklemeyin: WhatsApp'tan yazarak veya doğrudan arayarak durumu
     excerpt:
       "Kırılan diş, düşen dolgu, apse ve travma: hangi durum bekleyebilir, hangisi aynı gün müdahale ister? Küçükçekmece ve çevresi için acil diş rehberi.",
     date: "2026-08-11",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Acil Diş Tedavisi",
     whatsappMessage:
       "Merhaba, acil bir diş sorunum var. Bugün için randevu alabilir miyim?",
     content: `
-"Acil" kelimesi diş hekimliğinde herkes için aynı şeyi ifade etmiyor. Bazı durumlar birkaç gün bekleyebilirken bazıları saatler içinde müdahale gerektirir. Bu yazıda ikisini ayırt etmenize yardımcı oluyoruz.
+Kısa cevap: Yerinden çıkan kalıcı diş, durmayan kanama, yüzde şişlik ve ağrı kesiciye yanıt vermeyen şiddetli ağrı aynı gün müdahale gerektirir. Nefes alma veya yutma güçlüğü varsa diş kliniğine değil, 112 veya hastane acil servisine başvurun. Düşen dolgu veya küçük kırık genellikle birkaç gün bekleyebilir.
 
 ## Aynı gün müdahale gerektiren durumlar
 
@@ -463,6 +565,18 @@ Kliniğimiz Fevzi Çakmak Mahallesi, Sultan Murat Caddesi No:86 A adresindedir. 
 
 Hafta içi 09:00-19:00, cumartesi 09:00-17:00 arasında hizmet veriyoruz. Acil durumunuzu WhatsApp'tan kısaca yazarsanız, kliniğe gelmeden önce ne yapmanız gerektiğini de söyleyebiliriz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental abscess",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/conditions/dental-abscess/",
+      },
+      {
+        title: "Chipped, broken or cracked tooth",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/",
+      },
+    ],
     faqs: [
       {
         question: "Yerinden çıkan dişimi nasıl saklamalıyım?",
@@ -487,6 +601,7 @@ Hafta içi 09:00-19:00, cumartesi 09:00-17:00 arasında hizmet veriyoruz. Acil d
     excerpt:
       "İlk muayeneden kalıcı dişe kadar implant sürecinin tamamı: hangi tetkikler yapılır, kimler uygundur, süre ve maliyeti ne belirler? Küçükçekmece Dentakim.",
     date: "2026-08-18",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "İmplant",
     authorSlug: "dr-musa-burak-sakar",
@@ -494,9 +609,9 @@ Hafta içi 09:00-19:00, cumartesi 09:00-17:00 arasında hizmet veriyoruz. Acil d
     whatsappMessage:
       "Merhaba, implant tedavisi hakkında bilgi almak ve muayene randevusu oluşturmak istiyorum.",
     content: `
-"İmplant yaptırmak istiyorum ama nereden başlayacağımı bilmiyorum" cümlesini kliniğimizde çok sık duyuyoruz. Bu yazı, ilk adımdan kalıcı dişe kadar süreci sırasıyla anlatıyor.
+Kısa cevap: İlk adım muayene ve röntgendir. Ardından kemik durumunuz değerlendirilir, gerekirse tomografi istenir ve implant sayısı, süre ile maliyeti gösteren yazılı bir plan hazırlanır. Karar vermeden önce sağlık geçmişinizi ve kullandığınız ilaçları hekiminizle paylaşın.
 
-## Adım 1: Muayene ilk muayene
+## Adım 1: İlk muayene
 
 Süreç muayene ile başlar. Ağız içi incelemede eksik diş bölgesindeki dişeti kalınlığı, komşu dişlerin durumu ve kapanış ilişkisi değerlendirilir. Bu aşamada henüz hiçbir işlem yapılmaz; amaç mevcut tabloyu görmektir. Dentakim'de tedavi planlaması muayene sonrasında yapılır.
 
@@ -514,7 +629,7 @@ Görüntüler üzerinde implantın hangi açı ve derinlikte yerleştirileceği 
 
 ## Adım 5: İyileşme
 
-İmplantın kemikle kaynaşması (osseointegrasyon) alt çenede yaklaşık 2 ay, üst çenede 3 aya kadar sürebilir. Bu dönemde estetik kaygı varsa geçici protez uygulanır, böylece sosyal hayatınız etkilenmez.
+İmplantın kemikle kaynaşması (osseointegrasyon) genellikle 2–6 ay sürer; alt çenede çoğunlukla üst çeneye göre daha kısadır. Bu dönemde estetik kaygı varsa geçici protez uygulanır, böylece sosyal hayatınız etkilenmez.
 
 ## Adım 6: Protez aşaması
 
@@ -539,6 +654,18 @@ Toplam süre kemik durumuna, ek cerrahi ihtiyacına ve üst yapı planına göre
 
 Eksik dişiniz için implantın uygun olup olmadığını öğrenmenin tek yolu muayenedir ve bu sizi hiçbir şeye mecbur bırakmaz. WhatsApp'tan yazın ya da arayın; uygun bir gün belirleyip görüntülemeyi tamamlayalım, ardından yazılı planınızı elinize verelim.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+    ],
     faqs: [
       {
         question: "İmplant tedavisi ağrılı mıdır?",
@@ -568,13 +695,14 @@ Eksik dişiniz için implantın uygun olup olmadığını öğrenmenin tek yolu 
     excerpt:
       "Kanal tedavisi hangi durumlarda gerekir, kaç seans sürer, ağrılı mıdır ve sonrasında dişin ömrü ne kadardır? Küçükçekmece Dentakim rehberi.",
     date: "2026-07-28",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "Kanal Tedavisi",
     serviceSlug: "kanal-tedavisi",
     whatsappMessage:
       "Merhaba, kanal tedavisi hakkında bilgi almak ve randevu oluşturmak istiyorum.",
     content: `
-Kanal tedavisi, adı geçtiğinde çoğu hastanın gerildiği bir işlemdir. Oysa modern anestezi ve tekniklerle bugün dolgudan çok farklı bir konfor sunmaz. Bu yazıda ne olduğunu, ne zaman gerektiğini ve süreci adım adım anlatıyoruz.
+Kısa cevap: Kanal tedavisi, dişin içindeki iltihaplı veya enfekte dokunun temizlenip kanalların doldurulmasıdır; amaç dişi çekmeden korumaktır. Lokal anestezi altında yapılır ve çoğu hastada dolgu yaptırmaya benzer bir rahatsızlık hissedilir. Sonrasında birkaç gün hassasiyet olabilir.
 
 ## Kanal tedavisi nedir?
 
@@ -619,6 +747,18 @@ Doğru yapılmış ve uygun şekilde restore edilmiş bir diş ömür boyu kulla
 
 Ağrınız varsa veya "kanal tedavisi gerekiyor" dendiyse ikinci bir görüş almak sizin hakkınızdır. Muayene muayene için WhatsApp'tan yazabilir ya da doğrudan arayabilirsiniz; röntgen sonrası size hangi seçeneklerin bulunduğunu yazılı olarak paylaşıyoruz.
     `.trim(),
+    sources: [
+      {
+        title: "Root canal treatment",
+        publisher: "NHS 111 Wales",
+        url: "https://111.wales.nhs.uk/Rootcanaltreatment/",
+      },
+      {
+        title: "Root Canal",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/21759-root-canal",
+      },
+    ],
     faqs: [
       {
         question: "Kanal tedavisi kaç seans sürer?",
@@ -648,6 +788,7 @@ Ağrınız varsa veya "kanal tedavisi gerekiyor" dendiyse ikinci bir görüş al
     excerpt:
       "Ofis tipi beyazlatmanın seans sayısı, kalıcılığı, hassasiyet riski ve marketten alınan ürünlerin gerçek etkisi. Küçükçekmece Dentakim.",
     date: "2026-08-01",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Diş Beyazlatma",
     authorSlug: "dr-berna-kalkan-yardim",
@@ -655,7 +796,7 @@ Ağrınız varsa veya "kanal tedavisi gerekiyor" dendiyse ikinci bir görüş al
     whatsappMessage:
       "Merhaba, diş beyazlatma hakkında bilgi almak ve randevu oluşturmak istiyorum.",
     content: `
-Diş beyazlatma, doğru uygulandığında dişe zarar vermeyen ve sonucu öngörülebilir bir işlemdir. Yanlış uygulandığında ise kalıcı hassasiyet ve mine hasarı bırakabilir. Farkı belirleyen şey yöntem değil, öncesinde yapılan değerlendirmedir.
+Kısa cevap: Diş beyazlatma, renk açıcı jelin klinikte veya kişiye özel plakla evde uygulanmasıyla yapılır. Hekim kontrolünde genellikle güvenlidir; en sık yan etkisi geçici hassasiyet ve diş eti tahrişidir. Sonuç kalıcı değildir ve dolgu, kaplama gibi restorasyonların rengi açılmaz.
 
 ## Dişler neden sararır?
 
@@ -698,6 +839,18 @@ Beslenme alışkanlıklarına göre ortalama 1-3 yıl. İşlemden sonraki ilk 48
 
 Beyazlatmanın sizin diş yapınıza uygun olup olmadığını muayenede netleştirebiliriz. WhatsApp'tan yazın veya arayın; mevcut renginizi ölçüp gerçekçi bir sonuç beklentisi oluşturalım.
     `.trim(),
+    sources: [
+      {
+        title: "Teeth whitening",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+      },
+      {
+        title: "Whitening",
+        publisher: "American Dental Association",
+        url: "https://www.ada.org/resources/ada-library/oral-health-topics/whitening",
+      },
+    ],
     faqs: [
       {
         question: "Diş beyazlatma kaç seans sürer?",
@@ -728,6 +881,7 @@ Beyazlatmanın sizin diş yapınıza uygun olup olmadığını muayenede netleş
     excerpt:
       "Titanyum mu zirkonyum mu, Alman mı Amerikan mı? İmplant sistemi seçiminde gerçekten belirleyici olan kriterler ve markanın neden tek başına yeterli olmadığı.",
     date: "2026-08-20",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "İmplant",
     authorSlug: "dr-musa-burak-sakar",
@@ -735,7 +889,7 @@ Beyazlatmanın sizin diş yapınıza uygun olup olmadığını muayenede netleş
     whatsappMessage:
       "Merhaba, implant sistemleri ve bana uygun seçenek hakkında bilgi almak istiyorum.",
     content: `
-"Hangi implant markası daha iyi?" sorusunun tek bir doğru cevabı yok. Marka, seçimin yalnızca bir parçası; asıl belirleyici olan sistemin sizin ağız yapınıza uygunluğu ve yıllar sonra parça bulabilme ihtimalidir. Bu yazıda seçimde gerçekten neye bakıldığını anlatıyoruz.
+Kısa cevap: İmplant sistemleri yüzey yapısı, bağlantı tipi, ölçü seçenekleri ve yedek parça erişimi bakımından ayrılır. Herkes için tek bir doğru marka yoktur; kemik durumunuza uygunluk ve yıllar sonra parça bulunabilmesi önemlidir. Kullanılan sistemin adını ve seri numarasını mutlaka isteyin.
 
 ## İmplant neyden yapılır?
 
@@ -788,6 +942,13 @@ Dentakim’de Medigma, Nucleoss, Bilim İmplant ve Osstem sistemleri uygulanmakt
 
 İmplant tedavisi düşünüyorsanız ve hangi sistemin size uygun olduğunu öğrenmek istiyorsanız WhatsApp'tan yazabilir veya doğrudan arayabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+    ],
     faqs: [
       {
         question: "Hangi implant markası en iyisi?",
@@ -823,6 +984,7 @@ Dentakim’de Medigma, Nucleoss, Bilim İmplant ve Osstem sistemleri uygulanmakt
     excerpt:
       "Zirkonyum köprü, implant üstü protez, tam ve bölümlü damak: protez türlerinin farkları, ömürleri ve hangi durumda hangisinin tercih edildiği.",
     date: "2026-08-20",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "Protez",
     authorSlug: "dr-musa-burak-sakar",
@@ -830,7 +992,7 @@ Dentakim’de Medigma, Nucleoss, Bilim İmplant ve Osstem sistemleri uygulanmakt
     whatsappMessage:
       "Merhaba, diş protezi seçenekleri hakkında bilgi almak ve muayene randevusu oluşturmak istiyorum.",
     content: `
-Eksik dişlerin tamamlanmasında tek bir doğru yöntem yok. Seçim; kaç dişin eksik olduğuna, çene kemiğinizin durumuna, komşu dişlerin sağlamlığına ve günlük yaşam alışkanlıklarınıza göre değişir. Bu yazıda protez türlerini yan yana koyuyoruz.
+Kısa cevap: Diş protezleri sabit ve hareketli olarak ikiye ayrılır. Kaplama, köprü ve implant üstü dişler sabittir; tam ve bölümlü protezler çıkarılıp temizlenir. Seçim eksik diş sayısına, kemiğe, komşu dişlerin durumuna ve bütçeye göre yapılır.
 
 ## Protezler ikiye ayrılır
 
@@ -851,7 +1013,7 @@ Dezavantajı: köprü için komşu dişlerin aşındırılması gerekir. O dişl
 
 Çene kemiğine yerleştirilen implantlardan destek alan sabit veya çıkarılabilir protezlerdir. Komşu dişlere dokunulmaz, çiğneme kuvveti doğrudan kemiğe aktarılır.
 
-Tam dişsizlikte özellikle alt çenede "overdenture" adı verilen çözüm sık tercih edilir: 2-4 implant üzerine oturan, hasta tarafından çıkarılabilen ama yerinden oynamayan protez. Alt tam damağın kaymasından şikâyet eden hastalarda konfor farkı belirgindir.
+Tam dişsizlikte özellikle alt çenede "overdenture" adı verilen çözüm sık tercih edilir: 2-4 implant üzerine oturan, hasta tarafından çıkarılabilen ve oynaması belirgin şekilde azalan protez. Alt tam damağın kaymasından şikâyet eden hastalarda konfor farkı belirgindir.
 
 ## Tam damak protezi
 
@@ -885,6 +1047,18 @@ Protez tedavilerimizi [Protez ve Zirkonyum sayfamızda](/hizmetler/protez-zirkon
 
 Size hangi protezin uygun olduğunu öğrenmek için WhatsApp'tan yazabilir ya da doğrudan arayabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10900-dentures",
+      },
+      {
+        title: "Implant Supported Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/24303-implant-supported-dentures",
+      },
+    ],
     faqs: [
       {
         question: "Sabit protez mi hareketli protez mi daha iyi?",
@@ -914,6 +1088,7 @@ Size hangi protezin uygun olduğunu öğrenmek için WhatsApp'tan yazabilir ya d
     excerpt:
       "Lamina veneer, zirkonyum kaplama, bonding ve gülüş tasarımı arasındaki farklar; hangi durumda hangisi uygulanır, diş kesilmesi şart mı?",
     date: "2026-08-20",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "Estetik Diş Hekimliği",
     authorSlug: "dr-berna-kalkan-yardim",
@@ -921,6 +1096,8 @@ Size hangi protezin uygun olduğunu öğrenmek için WhatsApp'tan yazabilir ya d
     whatsappMessage:
       "Merhaba, estetik diş tedavileri ve gülüş tasarımı hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: Estetik diş hekimliği; beyazlatma, bonding, lamina ve kaplama gibi işlemlerle dişlerin rengini, şeklini ve dizilimini iyileştirmeyi amaçlar. Uygun yaklaşım, hedefe en az müdahaleyle ulaşan seçenekten başlamaktır.
+
 Estetik diş hekimliği tek bir işlem değil, dişlerin rengini, formunu ve dizilimini yüz hatlarıyla uyumlu hâle getirmeyi amaçlayan bir planlama yaklaşımıdır. Aynı sonuca birden çok yoldan ulaşılabilir; hangisinin uygun olduğu dişin mevcut durumuna bağlıdır.
 
 ## En az müdahaleden en fazlasına
@@ -980,6 +1157,18 @@ Estetik tedavilerimizi [Protez ve Zirkonyum sayfamızda](/hizmetler/protez-zirko
 
 Kendi gülüşünüz için hangi yöntemin uygun olduğunu öğrenmek isterseniz WhatsApp'tan yazabilir ya da telefonla ulaşabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Cosmetic Dentistry",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23914-cosmetic-dentistry",
+      },
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+    ],
     faqs: [
       {
         question: "Lamina mı zirkonyum mu tercih edilmeli?",
@@ -1013,11 +1202,14 @@ Kendi gülüşünüz için hangi yöntemin uygun olduğunu öğrenmek isterseniz
     excerpt:
       "Hollywood Smile’ın ne olduğu, lamina ve zirkonyum seçenekleri, kimler için uygun olduğu, kaç günde tamamlandığı ve doğal görünüm için dikkat edilmesi gerekenler.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "Gülüş Tasarımı",
     serviceSlug: "gulus-tasarimi",
     whatsappMessage: "Merhaba, Hollywood Smile ve gülüş tasarımı hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: Hollywood Smile, gülerken görünen dişlerin lamina veya zirkonyumla birlikte yenilendiği kapsamlı bir gülüş tasarımıdır. Yalnızca kaplama içeren planlar çoğu vakada 1–3 hafta sürer. Diş aşındırması kalıcı olduğundan karar öncesinde tasarımı ağızda prova etmek önemlidir.
+
 Hollywood Smile, ön bölgede gülerken görünen dişlerin (genellikle üst ve alt çenede 8–10 diş) lamina veneer veya zirkonyum kaplamalarla aynı plan içinde yenilendiği kapsamlı gülüş tasarımına verilen addır. Tıbbi bir terim değil, gülüş tasarımının en bilinen uygulama biçimini anlatan yaygın bir ifadedir.
 
 ## Hollywood Smile ile gülüş tasarımı arasındaki fark
@@ -1056,6 +1248,18 @@ Lamina ve zirkonyum çürümez; ancak altındaki diş ve diş eti çürüyebilir
 
 Ayrıntılar için [Gülüş Tasarımı sayfamıza](/hizmetler/gulus-tasarimi) ve [Lamina Veneer sayfamıza](/hizmetler/lamina-veneer) göz atabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+      {
+        title: "Cosmetic Dentistry",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23914-cosmetic-dentistry",
+      },
+    ],
     faqs: [
       {
         question: "Hollywood Smile kaç günde yapılır?",
@@ -1080,11 +1284,14 @@ Ayrıntılar için [Gülüş Tasarımı sayfamıza](/hizmetler/gulus-tasarimi) v
     excerpt:
       "Dijital gülüş tasarımında fotoğraf, ölçü ve prova (mock-up) aşamaları; hangi tedavilerin plana girebileceği ve sonucu önceden görmenin yolu.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Gülüş Tasarımı",
     serviceSlug: "gulus-tasarimi",
     whatsappMessage: "Merhaba, gülüş tasarımı için bilgi almak istiyorum.",
     content: `
+Kısa cevap: Gülüş tasarımı muayene, fotoğraf ve ölçüyle başlar; dijital tasarım hazırlanır, ağızda prova edilir ve onayınızdan sonra kalıcı işleme geçilir. Yalnızca kaplama içeren planlar çoğu vakada 1–3 hafta sürer.
+
 Gülüş tasarımı, tek tek dişler yerine gülüşün bütününü yüzünüzle birlikte planlamaktır. Amaç dişleri olabildiğince beyaz veya simetrik yapmak değil; renk, form ve oranı yüz hatlarınıza uygun hale getirmektir.
 
 ## Planlamada neler değerlendirilir?
@@ -1117,6 +1324,18 @@ Gülüş tasarımı bir tedavi paketi değil, bir plandır. Plana; [diş beyazla
 
 Yalnızca kaplama içeren planlar çoğu vakada 1–3 hafta sürer. Ortodonti veya implant içeren kapsamlı planlar aylar alabilir; takvim muayene sonrası yazılı olarak paylaşılır.
     `.trim(),
+    sources: [
+      {
+        title: "Cosmetic Dentistry",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23914-cosmetic-dentistry",
+      },
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+    ],
     faqs: [
       {
         question: "Gülüş tasarımı sonucunu önceden görebilir miyim?",
@@ -1136,11 +1355,14 @@ Yalnızca kaplama içeren planlar çoğu vakada 1–3 hafta sürer. Ortodonti ve
     excerpt:
       "Lamina veneer ile zirkonyum kaplama arasındaki farklar: aşındırma miktarı, dayanıklılık, estetik, hangi durumda hangisinin tercih edildiği.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Estetik Diş Hekimliği",
     serviceSlug: "lamina-veneer",
     whatsappMessage: "Merhaba, lamina ve zirkonyum seçenekleri hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: Diş sağlamsa ve yalnızca renk ya da şekil değişecekse genellikle lamina; büyük dolgu, kırık veya ciddi madde kaybı varsa zirkonyum kaplama düşünülür. Lamina dişin ön yüzünü, zirkonyum tamamını kaplar ve daha fazla aşındırma gerektirir.
+
 Lamina veneer ve zirkonyum kaplama, gülüş tasarımında en sık kullanılan iki yöntemdir. İkisi de estetik sonuç verebilir; aralarındaki temel fark, dişin ne kadarını kapladıkları ve ne kadar aşındırma gerektirdikleridir.
 
 ## Kısa karşılaştırma
@@ -1169,6 +1391,18 @@ Ciddi diş sıkma (bruksizm) hem lamina hem zirkonyum için risk oluşturur; lam
 
 Seçim; dişlerin mevcut durumu, kapanış, diş eti sağlığı ve estetik beklentiye göre muayenede yapılır. Dijital tasarım ve prova, iki seçeneğin görünümünü karşılaştırmaya yardımcı olur. Ayrıntılar için [Lamina Veneer](/hizmetler/lamina-veneer) ve [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfalarımıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+      {
+        title: "Dental Crowns",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns",
+      },
+    ],
     faqs: [
       {
         question: "Lamina mı daha dayanıklı zirkonyum mu?",
@@ -1188,11 +1422,14 @@ Seçim; dişlerin mevcut durumu, kapanış, diş eti sağlığı ve estetik bekl
     excerpt:
       "Tamamen dişsiz çenede dört veya altı implant üzerine sabit protez: farkları, kemik gereksinimi, süreç ve hibrit protez seçenekleri.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "İmplant",
     serviceSlug: "all-on-4-implant",
     whatsappMessage: "Merhaba, All-on-4 ve All-on-6 hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: İkisinden biri herkes için daha iyi değildir. Arka bölgede kemik sınırlıysa All-on-4 ek kemik işlemini önleyebilir; kemik yeterliyse All-on-6 yükü daha fazla implanta dağıtır. Karar kemik ölçümü, kapanış ve genel sağlığa göre verilir.
+
 All-on-4 ve All-on-6, tamamen dişsiz veya dişleri kurtarılamayacak durumdaki bir çenede, sırasıyla dört veya altı implant üzerine hasta tarafından çıkarılmayan sabit bir protez yapılmasıdır. İkisi de hareketli takma dişe alternatif olarak değerlendirilir.
 
 ## Temel fark
@@ -1223,6 +1460,13 @@ Protezin altı ara yüz fırçası veya ağız duşu ile temizlenmeli, düzenli 
 
 Ayrıntılar: [All-on-4](/hizmetler/all-on-4-implant), [All-on-6](/hizmetler/all-on-6-implant), [Hibrit Protez](/hizmetler/hibrit-protez).
     `.trim(),
+    sources: [
+      {
+        title: "Implant Supported Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/24303-implant-supported-dentures",
+      },
+    ],
     faqs: [
       {
         question: "All-on-4 ile aynı gün diş takılır mı?",
@@ -1242,11 +1486,14 @@ Ayrıntılar: [All-on-4](/hizmetler/all-on-4-implant), [All-on-6](/hizmetler/all
     excerpt:
       "Gece diş sıkma ve gıcırdatmanın belirtileri, dişlere ve kaplamalara etkisi, gece plağının ne işe yaradığı ve nasıl kullanıldığı.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "Genel Diş Sağlığı",
     serviceSlug: "gece-plagi-bruksizm",
     whatsappMessage: "Merhaba, diş sıkma ve gece plağı hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: Sabahları çene yorgunluğu, baş ağrısı ve dişlerde aşınma diş sıkmanın sık belirtileridir. Kişiye özel gece plağı dişleri korur ama sıkmayı tamamen ortadan kaldırmaz; stres ve uyku sorunları gibi nedenlerin de ele alınması gerekir.
+
 Bruksizm, dişlerin farkında olmadan sıkılması veya gıcırdatılmasıdır. Gündüz de görülebilir; ancak en sık uykuda ortaya çıkar ve çoğu kişi bunu fark etmez.
 
 ## Belirtiler
@@ -1276,6 +1523,18 @@ Plak her gece takılır, sabah ılık su ve yumuşak fırçayla temizlenir, sıc
 
 Ayrıntılar için [Diş Sıkma ve Gece Plağı sayfamıza](/hizmetler/gece-plagi-bruksizm) bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Teeth grinding (bruxism)",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/symptoms/teeth-grinding/",
+      },
+      {
+        title: "Bruxism (Teeth Grinding)",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/diseases/10955-teeth-grinding-bruxism",
+      },
+    ],
     faqs: [
       {
         question: "Diş sıktığımı nasıl anlarım?",
@@ -1295,12 +1554,13 @@ Ayrıntılar için [Diş Sıkma ve Gece Plağı sayfamıza](/hizmetler/gece-plag
     excerpt:
       "Üst çene arka bölgede implant için kemik yetersizse uygulanan sinüs lifting (sinüs yükseltme): açık ve kapalı yöntem, iyileşme ve dikkat edilmesi gerekenler.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "İmplant",
     serviceSlug: "kemik-grefti-sinus-lifting",
     whatsappMessage: "Merhaba, sinüs lifting ve kemik grefti hakkında bilgi almak istiyorum.",
     content: `
-Üst çenenin arka bölgesinde dişler kaybedildikten sonra kemik zamanla erir ve üzerindeki sinüs boşluğu aşağı doğru genişleyebilir. Bu durumda implant için yeterli kemik yüksekliği kalmayabilir. Sinüs lifting, sinüs zarının nazikçe yükseltilip altına greft materyali yerleştirilerek kemik yüksekliğinin artırılmasıdır.
+Kısa cevap: Sinüs lifting, üst çenenin arka bölgesinde implant için kemik yüksekliği yetersizse sinüs tabanının yükseltilip altına greft konmasıdır. Bazı vakalarda implant aynı seansta yerleştirilir, bazılarında kemiğin oluşması için aylarca beklenir. Kemik yeterliyse bu işleme gerek yoktur.
 
 ## Ne zaman gerekir?
 
@@ -1321,6 +1581,13 @@ Sinüs zarında yırtılma, enfeksiyon veya greftin yeterli kaynaşmaması gibi 
 
 Ayrıntılar için [Kemik Grefti ve Sinüs Lifting](/hizmetler/kemik-grefti-sinus-lifting) ve [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfalarımıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Sinus Augmentation",
+        publisher: "American Academy of Periodontology",
+        url: "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/sinus-augmentation/",
+      },
+    ],
     faqs: [
       {
         question: "Sinüs lifting sonrası implant ne zaman yapılır?",
@@ -1344,10 +1611,13 @@ Ayrıntılar için [Kemik Grefti ve Sinüs Lifting](/hizmetler/kemik-grefti-sinu
     excerpt:
       "Tek veya birkaç eksik dişte implant ile köprünün farkları: komşu dişlere etkisi, süre, bakım ve hangi durumda hangisinin önerildiği.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
     content: `
+Kısa cevap: Komşu dişler sağlamsa ve kemik uygunsa implant, bu dişlere dokunmadığı için genellikle daha koruyucudur. Komşu dişler zaten kaplama gerektiriyorsa veya cerrahi uygun değilse köprü mantıklı olabilir. Köprü haftalar, implant aylar sürer.
+
 Eksik bir dişi tamamlamanın en yaygın iki sabit yolu implant ve köprüdür. İkisi de çiğneme ve estetiği geri kazandırabilir; aralarındaki temel fark, komşu dişlere ne kadar dokunulduğu ve kemiğin nasıl etkilendiğidir.
 
 ## Köprü nasıl yapılır?
@@ -1372,6 +1642,18 @@ Komşu dişler zaten büyük dolgulu veya kaplamalıysa köprü mantıklı olabi
 
 Ayrıntılar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) ve [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfalarımıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+      {
+        title: "Dental treatments",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      },
+    ],
     faqs: [
       {
         question: "İmplant mı köprü mü daha uzun ömürlü?",
@@ -1391,10 +1673,13 @@ Ayrıntılar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) ve [Zirkonyu
     excerpt:
       "Zirkonyum ve metal destekli porselen kaplamaların estetik, dayanıklılık ve diş eti uyumu açısından farkları; hangisinin hangi dişte tercih edildiği.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "Protez",
     serviceSlug: "protez-zirkonyum",
     content: `
+Kısa cevap: Ön dişlerde metal yansıması istemeyenler için zirkonyum genellikle daha estetik bir seçenektir. Metal destekli porselen de uzun süredir kullanılan dayanıklı bir yöntemdir, ancak zamanla diş eti kenarında metal görünebilir. Uygun malzeme dişin yerine ve kapanışa göre seçilir.
+
 Kaplama (kron) yaptıracak hastaların en sık sorduğu sorulardan biri, zirkonyum ile metal destekli porselen arasındaki farktır. İkisinde de dişin üzeri tamamen kaplanır; fark alt yapının malzemesindedir.
 
 ## Metal destekli porselen
@@ -1416,6 +1701,13 @@ Alt yapı beyaz renkli zirkonyum oksit seramiktir; metal içermez. Işığı kı
 
 Ön dişlerde estetik öncelikliyse zirkonyum veya [lamina veneer](/hizmetler/lamina-veneer) değerlendirilir. Seçim; dişin durumu, kapanış, diş sıkma alışkanlığı ve beklentiye göre muayenede yapılır. Ayrıntılar için [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Crowns",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns",
+      },
+    ],
     faqs: [
       {
         question: "Zirkonyum kaplama kararır mı?",
@@ -1435,10 +1727,13 @@ Alt yapı beyaz renkli zirkonyum oksit seramiktir; metal içermez. Işığı kı
     excerpt:
       "Soğuk, sıcak veya tatlıyla dişlerin sızlamasının nedenleri, evde dikkat edilmesi gerekenler ve diş hekimine ne zaman gidilmeli.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "Genel Diş Sağlığı",
     serviceSlug: "dis-dolgusu",
     content: `
+Kısa cevap: Diş hassasiyetinin en sık nedenleri diş eti çekilmesi, mine aşınması, çürük ve çatlaktır. Yumuşak fırça ve hassasiyet macunu hafif vakalarda yardımcı olabilir. Ağrı tek dişteyse, uzun sürüyorsa veya kendiliğinden başlıyorsa muayene gerekir.
+
 Diş hassasiyeti; soğuk, sıcak, tatlı veya ekşi bir şeyle temas edildiğinde dişte kısa süreli, keskin bir sızlama hissidir. Genellikle dişin iç tabakası olan dentinin açığa çıkmasıyla ilişkilidir.
 
 ## Sık nedenler
@@ -1460,6 +1755,13 @@ Diş hassasiyeti; soğuk, sıcak, tatlı veya ekşi bir şeyle temas edildiğind
 
 Hassasiyet tek bir dişte, uzun süreli veya giderek artıyorsa; uyaran kalktıktan sonra ağrı devam ediyorsa ya da kendiliğinden ağrı başladıysa çürük veya sinir iltihabı olabilir. Bu durumda muayene gerekir. Tedavi nedene göre [dolgu](/hizmetler/dis-dolgusu), flor uygulaması, diş eti tedavisi veya [kanal tedavisi](/hizmetler/kanal-tedavisi) olabilir.
     `.trim(),
+    sources: [
+      {
+        title: "Sensitive Teeth: Causes, Treatment & Prevention",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/symptoms/10954-teeth-sensitivity",
+      },
+    ],
     faqs: [
       {
         question: "Diş hassasiyeti kendiliğinden geçer mi?",
@@ -1479,11 +1781,12 @@ Hassasiyet tek bir dişte, uzun süreli veya giderek artıyorsa; uyaran kalktık
     excerpt:
       "Gömülü yirmilik diş çekiminden sonra ilk 24 saat, şişlik ve ağrı yönetimi, ne yenir, ne zaman fırçalanır ve hangi belirtilerde hekime başvurulur.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Ağız Cerrahisi",
     serviceSlug: "agiz-dis-cene-cerrahisi",
     content: `
-Yirmilik (üçüncü büyük azı) diş çekimi, özellikle gömülü dişlerde küçük bir cerrahi işlemdir. İyileşmenin rahat geçmesi büyük ölçüde ilk günlerde yapılanlara bağlıdır.
+Kısa cevap: Yirmilik diş çekiminden sonra ağrı ve şişlik normaldir; genellikle ilk birkaç günden sonra azalır, tam iyileşme iki haftayı bulabilir. İlk 24 saat tükürmeyin, pipet kullanmayın, sigara içmeyin ve yumuşak, ılık gıdalar yiyin. Ağrı günler geçtikçe artıyorsa hekiminizi arayın.
 
 ## İlk 24 saat
 
@@ -1509,6 +1812,13 @@ Yirmilik (üçüncü büyük azı) diş çekimi, özellikle gömülü dişlerde 
 
 Kanama durmuyorsa, ağrı 3–4. günden sonra azalmak yerine artıyorsa, ateş, kötü koku veya tat, belirgin yutkunma veya ağız açma güçlüğü varsa hekiminize başvurun. Ayrıntılar için [Ağız, Diş ve Çene Cerrahisi](/hizmetler/agiz-dis-cene-cerrahisi) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Wisdom tooth removal",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+      },
+    ],
     faqs: [
       {
         question: "Yirmilik diş çekimi sonrası şişlik kaç gün sürer?",
@@ -1528,9 +1838,12 @@ Kanama durmuyorsa, ağrı 3–4. günden sonra azalmak yerine artıyorsa, ateş,
     excerpt:
       "Fırçalarken veya diş ipi kullanırken diş etlerinin kanamasının en sık nedenleri, diş taşının rolü, evde bakım ve tedavi seçenekleri.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "Genel Diş Sağlığı",
     content: `
+Kısa cevap: En sık neden, diş eti kenarında biriken plağın yol açtığı iltihaptır. Fırçalamayı bırakmayın; yumuşak fırça ve ara yüz temizliğiyle devam edin. Kanama sürüyorsa diş taşı ve diş eti hastalığı açısından muayene gerekir.
+
 Diş eti kanaması çoğunlukla diş etinde iltihap (gingivitis) olduğunu gösterir. Sık görülür ve erken dönemde genellikle geri döndürülebilir; ancak ihmal edildiğinde diş eti çekilmesine ve kemik kaybına (periodontitis) ilerleyebilir.
 
 ## En sık nedenler
@@ -1553,6 +1866,13 @@ Diş taşı varsa profesyonel temizlik (diş taşı temizliği) gerekir. Daha il
 
 Kendiliğinden ve durmayan kanama, diş etinde belirgin şişlik ve ağrı, apse veya sallanan dişler varsa vakit kaybetmeden muayene olun.
     `.trim(),
+    sources: [
+      {
+        title: "Periodontal (Gum) Disease",
+        publisher: "NIDCR",
+        url: "https://www.nidcr.nih.gov/health-info/gum-disease",
+      },
+    ],
     faqs: [
       {
         question: "Diş eti kanaması kendiliğinden geçer mi?",
@@ -1572,9 +1892,12 @@ Kendiliğinden ve durmayan kanama, diş etinde belirgin şişlik ve ağrı, apse
     excerpt:
       "Ağız kokusunun ağız içi ve ağız dışı nedenleri, dil temizliği, diş eti hastalığının rolü ve kalıcı ağız kokusunda yapılması gerekenler.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "5 dk",
     category: "Genel Diş Sağlığı",
     content: `
+Kısa cevap: Ağız kokusu çoğunlukla dil üzerindeki bakteri tabakası, diş eti hastalığı, çürük veya ağız kuruluğundan kaynaklanır. Dişleri, diş aralarını ve dili temizlemek ilk adımdır. Birkaç haftada geçmiyorsa diş hekimine başvurun.
+
 Ağız kokusunun (halitozis) büyük çoğunluğu ağız içi kaynaklıdır. Bakterilerin ürettiği kükürtlü bileşikler kokunun ana nedenidir; bu yüzden çözüm çoğunlukla ağız içinden başlar.
 
 ## Ağız içi nedenler
@@ -1603,6 +1926,13 @@ Gargaralar kokuyu geçici olarak maskeleyebilir; altta yatan neden tedavi edilme
 
 Diş eti sağlığı, çürükler, eski dolgu ve kaplamaların uyumu kontrol edilir. Gerekirse diş taşı temizliği, [dolgu](/hizmetler/dis-dolgusu) yenilemesi veya [kanal tedavisi](/hizmetler/kanal-tedavisi) planlanır.
     `.trim(),
+    sources: [
+      {
+        title: "Bad breath",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/symptoms/bad-breath/",
+      },
+    ],
     faqs: [
       {
         question: "Sabahları ağız kokusu normal mi?",
@@ -1622,10 +1952,13 @@ Diş eti sağlığı, çürükler, eski dolgu ve kaplamaların uyumu kontrol edi
     excerpt:
       "Bonding (kompozit estetik) ile diş aralıkları, küçük kırıklar ve şekil bozukluklarının tek seansta düzeltilmesi; avantajları, sınırları ve bakım.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "4 dk",
     category: "Estetik Diş Hekimliği",
     serviceSlug: "gulus-tasarimi",
     content: `
+Kısa cevap: Bonding, küçük kırık, aralık ve şekil bozukluklarının diş renginde kompozitle düzeltilmesidir; çoğu zaman tek seansta biter. Porselene göre daha kolay lekelenir ve genellikle 3–10 yıl içinde yenileme veya rötuş gerektirir.
+
 Bonding, diş renginde kompozit dolgu maddesinin diş yüzeyine katman katman şekillendirilerek uygulanmasıdır. Küçük estetik sorunları çoğu zaman tek seansta ve diş aşındırmadan veya çok az aşındırarak düzeltmeyi amaçlar.
 
 ## Hangi durumlarda kullanılır?
@@ -1651,6 +1984,13 @@ Normal fırçalama ve diş ipi yeterlidir. Tırnak yeme, kalem ısırma gibi al�
 
 Bonding, çoğu zaman [gülüş tasarımı](/hizmetler/gulus-tasarimi) planının en az müdahaleli seçeneklerinden biridir; sizin için uygun olup olmadığı muayenede belirlenir.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Bonding",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10922-dental-bonding",
+      },
+    ],
     faqs: [
       {
         question: "Bonding kaç yıl dayanır?",
@@ -1670,9 +2010,12 @@ Bonding, çoğu zaman [gülüş tasarımı](/hizmetler/gulus-tasarimi) planını
     excerpt:
       "Diş taşı temizliğinin mineye zarar verip vermediği, temizlik sonrası hassasiyet ve kanama, ne sıklıkla yaptırılması gerektiği.",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "4 dk",
     category: "Genel Diş Sağlığı",
     content: `
+Kısa cevap: Hayır, diş hekiminin yaptığı diş taşı temizliği doğru uygulandığında mineyi inceltmez. Sonrasında birkaç gün hassasiyet olabilir. Asıl zararlı olan, diş taşının kalması ve diş eti hastalığını ilerletmesidir. Sıklık kişiye göre belirlenir.
+
 Diş taşı, diş yüzeyinde biriken bakteri plağının tükürükteki minerallerle sertleşmesiyle oluşur. Sertleştikten sonra fırçayla temizlenemez ve diş eti iltihabının en önemli nedenlerinden biridir.
 
 ## Temizlik mineye zarar verir mi?
@@ -1693,6 +2036,18 @@ Temizlik sonrası birkaç gün sıcak-soğuk hassasiyeti ve hafif kanama görül
 
 Diş taşı temizliği; [gülüş tasarımı](/hizmetler/gulus-tasarimi), [beyazlatma](/hizmetler/dis-beyazlatma) ve [implant](/hizmetler/implant-tedavisi) gibi tedavilerden önce de genellikle ilk adımdır.
     `.trim(),
+    sources: [
+      {
+        title: "Periodontal (Gum) Disease",
+        publisher: "NIDCR",
+        url: "https://www.nidcr.nih.gov/health-info/gum-disease",
+      },
+      {
+        title: "Dental treatments",
+        publisher: "NHS",
+        url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      },
+    ],
     faqs: [
       {
         question: "Diş taşı temizliği ağrılı mı?",
@@ -1712,11 +2067,14 @@ Diş taşı temizliği; [gülüş tasarımı](/hizmetler/gulus-tasarimi), [beyaz
     excerpt:
       "Invisalign ve diğer şeffaf plak (clear aligner) sistemleri nasıl çalışır, aralarındaki farklar nelerdir, kimler için uygundur ve tedavi kaç ay sürer?",
     date: "2026-10-29",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Ortodonti",
     serviceSlug: "seffaf-plak-tedavisi",
     whatsappMessage: "Merhaba, şeffaf plak tedavisi hakkında bilgi almak istiyorum.",
     content: `
+Kısa cevap: Invisalign bir şeffaf plak markasıdır; tedavinin genel adı şeffaf plaktır. Farklı markalar aynı prensiple çalışır: dişler, sırayla değiştirilen kişiye özel plaklarla hareket ettirilir. Sonuçta vaka seçimi, planlama ve plağın günde yaklaşık 22 saat takılması belirleyicidir.
+
 Invisalign, şeffaf plak (clear aligner) ile diş hizalama yönteminin en bilinen markalarından biridir. Yöntemin genel adı şeffaf plak tedavisidir; farklı firmaların benzer prensiple çalışan sistemleri bulunur.
 
 ## Şeffaf plak nasıl çalışır?
@@ -1752,6 +2110,18 @@ Dişlerin eski konumuna dönmemesi için pekiştirme plağı (retainer) kullanı
 
 Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) ve [Ortodonti](/hizmetler/ortodonti) sayfalarımıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Clear Aligners",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/clear-aligners",
+      },
+      {
+        title: "Braces vs. Clear Aligners",
+        publisher: "American Association of Orthodontists",
+        url: "https://aaoinfo.org/whats-trending/braces-vs-clear-aligners/",
+      },
+    ],
     faqs: [
       {
         question: "Invisalign ile diğer şeffaf plaklar arasındaki fark nedir?",
@@ -1776,7 +2146,7 @@ Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) ve [
     excerpt:
       "İmplant fiyatını belirleyen etkenler: implant sayısı, marka, kemik grefti, üst yapı malzemesi ve geçici diş. Teklifleri doğru karşılaştırmak için kontrol listesi.",
     date: "2026-12-09",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -1826,6 +2196,18 @@ Güncel ödeme seçenekleri için [Fiyatlar](/fiyatlar) sayfamıza bakabilir vey
 
 Ön muayene randevusu için telefonla arayabilir ya da WhatsApp'tan yazabilirsiniz. Süreci [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamızda adım adım anlattık.
     `.trim(),
+    sources: [
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+    ],
     faqs: [
       {
         question: "İmplant fiyatına üstteki diş dahil mi?",
@@ -1850,6 +2232,7 @@ Güncel ödeme seçenekleri için [Fiyatlar](/fiyatlar) sayfamıza bakabilir vey
     excerpt:
       "Zirkonyum kaplama maliyetini etkileyen etkenler: kaç diş kaplanacağı, zirkonyum türü, kanal veya dolgu ihtiyacı ve laboratuvar işçiliği.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "Protez",
     serviceSlug: "protez-zirkonyum",
@@ -1890,6 +2273,13 @@ Dişleriniz sağlam ve yalnızca renk ya da form değişikliği istiyorsanız [l
 
 Muayenede dişleriniz, diş etiniz ve kapanışınız değerlendirilir; beklentilerinizi fotoğraflar üzerinden konuşuruz. Ardından kaç diş kaplanacağı, malzeme seçimi ve toplam maliyet yazılı olarak paylaşılır. Rengi ve formu kalıcı işleme geçmeden önce birlikte karar veririz. Detaylar için [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfamıza göz atabilir, [Fiyatlar](/fiyatlar) sayfamızdan fiyatı etkileyen etkenleri inceleyebilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Crowns",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns",
+      },
+    ],
     faqs: [
       {
         question: "Zirkonyum kaplama için dişler çok kesilir mi?",
@@ -1909,6 +2299,7 @@ Muayenede dişleriniz, diş etiniz ve kapanışınız değerlendirilir; beklenti
     excerpt:
       "Gülüş tasarımı maliyetini belirleyen etkenler: diş sayısı, lamina veya zirkonyum seçimi, beyazlatma, diş eti düzenlemesi ve dijital prova.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "Gülüş Tasarımı",
     serviceSlug: "gulus-tasarimi",
@@ -1948,6 +2339,18 @@ Hazırlık gerektirmeyen vakalarda süreç genellikle 1–2 hafta içinde tamaml
 
 Ön görüşme için bizi arayabilir veya WhatsApp'tan yazabilirsiniz. Ayrıntılar [Gülüş Tasarımı](/hizmetler/gulus-tasarimi) sayfamızda.
     `.trim(),
+    sources: [
+      {
+        title: "Cosmetic Dentistry",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23914-cosmetic-dentistry",
+      },
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+    ],
     faqs: [
       {
         question: "Hollywood Smile ile gülüş tasarımı aynı şey mi?",
@@ -1972,7 +2375,7 @@ Hazırlık gerektirmeyen vakalarda süreç genellikle 1–2 hafta içinde tamaml
     excerpt:
       "İmplant işlemi lokal anestezi altında yapılır. İşlem sırasında ve sonraki günlerde ne hissedilir, şişlik ne kadar sürer, ağrıyı azaltmak için neler yapılır?",
     date: "2026-12-09",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -2015,6 +2418,18 @@ Ek cerrahi işlem yapılan vakalarda şişlik ve hassasiyet biraz daha belirgin 
 
 Muayenede kemik durumunuz değerlendirilir, gerekirse görüntüleme merkezinde tomografi istenir. İşlem öncesi neler hissedeceğinizi, kaç seans süreceğini ve iyileşme döneminde yapmanız gerekenleri ayrıntılı olarak anlatırız. Tüm aşamalar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilir, sorularınız için bizi arayabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Leeds Teaching Hospitals NHS Trust",
+        url: "https://www.leedsth.nhs.uk/patients/resources/dental-implants/",
+      },
+    ],
     faqs: [
       {
         question: "İmplant mı diş çekimi mi daha ağrılı?",
@@ -2039,6 +2454,7 @@ Muayenede kemik durumunuz değerlendirilir, gerekirse görüntüleme merkezinde 
     excerpt:
       "Aynı gün implant ve geçici diş (hemen yükleme) hangi koşullarda yapılabilir? Avantajları, sınırları ve kalıcı dişin ne zaman takıldığı.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "7 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -2083,6 +2499,18 @@ Geçici diş estetik ve konuşma için takılır; implantlar henüz kemikle kayn
 
 Muayenede kemik durumunuz değerlendirilir; gerekirse görüntüleme merkezinde tomografi istenir. Hemen yükleme için uygun görünüyorsanız plan buna göre hazırlanır, ancak son karar işlem sırasında verilir. Detaylar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental implants explained",
+        publisher: "European Federation of Periodontology",
+        url: "https://www.efp.org/for-patients/dental-implants/dental-implants-explained/",
+      },
+      {
+        title: "Implant Supported Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/24303-implant-supported-dentures",
+      },
+    ],
     faqs: [
       {
         question: "Tek günde implant ile kalıcı diş takılır mı?",
@@ -2102,7 +2530,7 @@ Muayenede kemik durumunuz değerlendirilir; gerekirse görüntüleme merkezinde 
     excerpt:
       "İmplant için üst yaş sınırı yoktur; belirleyici olan genel sağlık ve kemik durumudur. Gençlerde alt yaş sınırı ve ileri yaşta dikkat edilmesi gerekenler.",
     date: "2026-12-09",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -2142,6 +2570,18 @@ Kontrol altındaki diyabet çoğu zaman implant için engel değildir. Kalp hast
 
 Muayenede genel sağlık geçmişiniz ve ilaçlarınız sorulur, kemik durumunuz incelenir. Size ve yaşam tarzınıza uygun, bakımı kolay bir plan birlikte belirlenir. Ayrıntılar [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamızda.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Implants",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10903-dental-implants",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Leeds Teaching Hospitals NHS Trust",
+        url: "https://www.leedsth.nhs.uk/patients/resources/dental-implants/",
+      },
+    ],
     faqs: [
       {
         question: "80 yaşında implant yaptırılır mı?",
@@ -2166,7 +2606,7 @@ Muayenede genel sağlık geçmişiniz ve ilaçlarınız sorulur, kemik durumunuz
     excerpt:
       "Kontrol altındaki diyabet çoğu zaman implant için engel değildir. Diyabet ve sigaranın implant iyileşmesine etkisi, tedavi öncesi ve sonrası dikkat edilecekler.",
     date: "2026-12-09",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "İmplant",
     serviceSlug: "implant-tedavisi",
@@ -2209,6 +2649,18 @@ Ayrıntılı bakım önerileri için [İmplant Sonrası Bakım](/blog/implant-so
 
 Muayenede sağlık geçmişiniz, ilaçlarınız ve kan değerleriniz sorulur. İmplant için uygunsanız plan buna göre hazırlanır; gerekiyorsa önce diş eti tedavisi veya kan şekeri kontrolü önerilir. Ayrıntılar için [İmplant Tedavisi](/hizmetler/implant-tedavisi) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Risk factors and indicators for peri-implant diseases: AO/AAP systematic review",
+        publisher: "PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40489307/",
+      },
+      {
+        title: "Dental Implants",
+        publisher: "Leeds Teaching Hospitals NHS Trust",
+        url: "https://www.leedsth.nhs.uk/patients/resources/dental-implants/",
+      },
+    ],
     faqs: [
       {
         question: "Şeker hastasına implant yapılır mı?",
@@ -2228,6 +2680,7 @@ Muayenede sağlık geçmişiniz, ilaçlarınız ve kan değerleriniz sorulur. İ
     excerpt:
       "Oynayan takma dişe alternatifler: implant destekli protez, All-on-4, All-on-6 ve hibrit protez. Hangi seçenek kimlere uygun, süreç nasıl işler?",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "8 dk",
     category: "İmplant",
     serviceSlug: "all-on-4-implant",
@@ -2274,6 +2727,18 @@ Sabit dişler ağızdan çıkarılmaz. Günlük fırçalamaya ek olarak ara yüz
 
 Ön görüşme için bizi arayabilir veya WhatsApp'tan yazabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Implant Supported Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/24303-implant-supported-dentures",
+      },
+      {
+        title: "Dentures",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10900-dentures",
+      },
+    ],
     faqs: [
       {
         question: "Takma dişi sabitlemek için kaç implant gerekir?",
@@ -2298,6 +2763,7 @@ Sabit dişler ağızdan çıkarılmaz. Günlük fırçalamaya ek olarak ara yüz
     excerpt:
       "Lamina için dişlerden ne kadar aşındırma yapılır, işlem geri alınabilir mi, kimlere uygun değildir? Lamina öncesi bilmeniz gerekenler.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Estetik Diş Hekimliği",
     serviceSlug: "lamina-veneer",
@@ -2339,6 +2805,13 @@ Dijital gülüş tasarımı ve ağız içi prova, hangi dişten ne kadar aşınd
 
 Muayenede dişleriniz, diş eti sağlığınız ve kapanışınız değerlendirilir. Dijital tasarım ve prova ile yeni gülüşünüzü kalıcı işlemden önce görürsünüz. Ayrıntılar için [Lamina](/hizmetler/lamina-veneer) sayfamıza ve [Lamina mı Zirkonyum mu?](/blog/lamina-mi-zirkonyum-mu) yazımıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+    ],
     faqs: [
       {
         question: "Lamina çıkarılırsa dişler eski haline döner mi?",
@@ -2363,6 +2836,7 @@ Muayenede dişleriniz, diş eti sağlığınız ve kapanışınız değerlendiri
     excerpt:
       "Zirkonyum kaplamanın ömrünü belirleyen etkenler: ağız hijyeni, diş sıkma, diş eti sağlığı ve kontroller. Kaplamanın değişmesi gerektiğini gösteren işaretler.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Protez",
     serviceSlug: "protez-zirkonyum",
@@ -2410,6 +2884,13 @@ Sorunsuz kullanılan bir kaplamanın yalnızca malzemesi nedeniyle değiştirilm
 
 Mevcut kaplamalarınızın durumu muayene ve röntgen ile değerlendirilir. Yenileme gerekiyorsa seçenekler ve maliyet yazılı olarak paylaşılır. Ayrıntılar için [Zirkonyum Kaplama](/hizmetler/protez-zirkonyum) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Crowns",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns",
+      },
+    ],
     faqs: [
       {
         question: "Zirkonyum kaplama çürür mü?",
@@ -2429,6 +2910,7 @@ Mevcut kaplamalarınızın durumu muayene ve röntgen ile değerlendirilir. Yeni
     excerpt:
       "Şeffaf plak (aligner) tedavi süresi vakaya göre değişir. Hafif, orta ve ileri düzey çapraşıklıkta ortalama süreler, günlük kullanım ve pekiştirme dönemi.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Ortodonti",
     serviceSlug: "seffaf-plak-tedavisi",
@@ -2472,6 +2954,18 @@ Evet. Diş ve diş eti sağlığı uygunsa ortodontik tedavi için üst yaş sı
 
 Ortodonti tedavilerimiz ortodontist hekimimiz tarafından planlanır. Ayrıntılar için [Şeffaf Plak Tedavisi](/hizmetler/seffaf-plak-tedavisi) sayfamıza bakabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Clear Aligners",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/clear-aligners",
+      },
+      {
+        title: "Braces vs. Clear Aligners",
+        publisher: "American Association of Orthodontists",
+        url: "https://aaoinfo.org/whats-trending/braces-vs-clear-aligners/",
+      },
+    ],
     faqs: [
       {
         question: "Şeffaf plak tedavisi en kısa kaç ay sürer?",
@@ -2496,6 +2990,7 @@ Ortodonti tedavilerimiz ortodontist hekimimiz tarafından planlanır. Ayrıntıl
     excerpt:
       "Ön dişler arasındaki boşluk (diastema) neden olur ve nasıl kapatılır? Bonding, lamina ve şeffaf plak seçeneklerinin farkları ve hangisinin kime uygun olduğu.",
     date: "2026-12-09",
+    updatedAt: "2026-12-24",
     readTime: "6 dk",
     category: "Estetik Diş Hekimliği",
     serviceSlug: "gulus-tasarimi",
@@ -2532,6 +3027,18 @@ Sonradan ortaya çıkan veya büyüyen boşluklar diş eti hastalığının işa
 
 Muayenede boşluğun nedeni, diş eti sağlığınız ve kapanışınız değerlendirilir. Seçenekler; süre, aşındırma ihtiyacı ve maliyetleri ile birlikte anlatılır. Gülüşünüzün bütününe uygun bir plan için [Gülüş Tasarımı](/hizmetler/gulus-tasarimi) sayfamıza da göz atabilirsiniz.
     `.trim(),
+    sources: [
+      {
+        title: "Dental Bonding",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/10922-dental-bonding",
+      },
+      {
+        title: "Dental Veneers",
+        publisher: "Cleveland Clinic",
+        url: "https://my.clevelandclinic.org/health/treatments/23522-dental-veneers",
+      },
+    ],
     faqs: [
       {
         question: "Diş arası boşluk tek seansta kapatılır mı?",
